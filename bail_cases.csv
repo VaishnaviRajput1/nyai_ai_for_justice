@@ -1,0 +1,1001 @@
+Case ID,Case Name,Crime Type,Severity,Case Age (Days),Client Age,Client Gender,Client Health,Criminal History,Location,Bail Amount,Priority Status,Court Backlog,Fast Track Decision
+0,Mohan Lal vs Pooja Mehta,Bank Check Bounce,Low,231,24,Male,Healthy,No,Rural,46887,Medium,4991,
+1,Prakash Associates vs Rani Sharma,Environmental Violation,Low,307,19,Female,Sick,Yes,Rural,8487,Medium,1063,Yes
+2,Amit Patel vs Neha Gupta,Bank Check Bounce,,87,68,Male,Critical,No,Urban,27491,,1506,Yes
+3,Prakash Associates vs Rani Sharma,Property Dispute,High,56,33,Male,,No,Rural,8220,,3074,Yes
+4,Mohan Lal vs Pooja Mehta,Traffic Violation,Low,177,68,Male,Critical,No,Rural,40571,,3877,Yes
+5,Rahul Sharma vs State of Maharashtra,Traffic Violation,Medium,341,45,Male,Sick,Yes,Urban,44029,,1633,Yes
+6,Kiran Enterprises vs Rakesh Kumar,Matrimonial Dispute,High,300,61,Female,Healthy,No,Rural,45796,Medium,2445,
+7,Global Tech Solutions vs Ramesh Singh,Environmental Violation,High,318,45,Male,,Yes,Rural,14792,Low,4448,Yes
+8,XYZ Pvt Ltd vs John Doe,Matrimonial Dispute,,327,68,Male,Healthy,Yes,Rural,13980,Low,1229,
+9,XYZ Pvt Ltd vs John Doe,Property Dispute,Low,123,20,Female,Healthy,Yes,Urban,20744,High,2575,
+10,Prakash Associates vs Rani Sharma,Matrimonial Dispute,High,318,23,Male,Critical,Yes,Rural,31403,High,3868,
+11,ABC vs Union of India,Consumer Protection,Medium,214,56,Other,Sick,No,Urban,46730,Low,374,No
+12,ABC vs Union of India,Matrimonial Dispute,,316,19,Male,Critical,No,Rural,3361,Low,1287,Yes
+13,Sita Devi vs Ram Kumar,Consumer Protection,Low,42,45,Female,Critical,No,Rural,2956,Low,3475,No
+14,National Insurance Co. vs Rajesh Kumar,Motor Vehicle Accident,Medium,210,43,Male,,Yes,Rural,35767,Medium,981,
+15,ABC vs Union of India,Rent Dispute,Medium,219,58,Male,Critical,No,Rural,27715,,1509,No
+16,Mohan Lal vs Pooja Mehta,Rent Dispute,,356,59,Male,,Yes,Rural,39109,High,3239,Yes
+17,Rahul Sharma vs State of Maharashtra,Rent Dispute,,171,38,Other,Critical,Yes,Urban,45749,,865,No
+18,Rahul Sharma vs State of Maharashtra,Environmental Violation,High,157,30,Other,Healthy,Yes,Rural,2204,Medium,322,Yes
+19,National Insurance Co. vs Rajesh Kumar,Contract Dispute,,23,37,Male,Critical,Yes,Rural,48148,Low,3899,
+20,XYZ Pvt Ltd vs John Doe,Traffic Violation,,175,23,Other,Healthy,Yes,Urban,21811,High,100,
+21,XYZ Pvt Ltd vs John Doe,Bank Check Bounce,Medium,61,37,Male,Critical,No,Rural,1650,Medium,4549,No
+22,Mohan Lal vs Pooja Mehta,Contract Dispute,Low,14,59,Female,Critical,Yes,Rural,38372,Medium,2716,
+23,ABC vs Union of India,Matrimonial Dispute,High,262,32,Other,,No,Rural,21477,Low,3222,Yes
+24,ABC vs Union of India,Environmental Violation,,34,39,Male,Sick,Yes,Urban,4073,Medium,832,
+25,Prakash Associates vs Rani Sharma,Theft,,251,29,Female,Critical,No,Rural,44416,Medium,1072,Yes
+26,Rahul Sharma vs State of Maharashtra,Theft,Medium,44,43,Other,Sick,Yes,Urban,15990,High,253,
+27,XYZ Pvt Ltd vs John Doe,Motor Vehicle Accident,High,15,22,Female,Sick,Yes,Urban,4588,,1533,
+28,Sunrise Enterprises vs State of Delhi,Bank Check Bounce,Medium,236,29,Female,Critical,No,Urban,2095,Medium,2563,No
+29,Sunrise Enterprises vs State of Delhi,Matrimonial Dispute,High,70,56,Female,Sick,Yes,Urban,23240,,2129,No
+30,Prakash Associates vs Rani Sharma,Environmental Violation,High,174,41,Other,Healthy,Yes,Rural,1695,,4487,Yes
+31,ABC vs Union of India,Motor Vehicle Accident,,137,67,Female,Sick,No,Urban,46526,High,956,
+32,Global Tech Solutions vs Ramesh Singh,Rent Dispute,Low,122,66,Male,Sick,Yes,Rural,9544,Medium,3428,No
+33,ABC vs Union of India,Traffic Violation,,275,20,Other,Critical,No,Urban,7279,,1961,No
+34,XYZ Pvt Ltd vs John Doe,Theft,Medium,169,39,Male,Healthy,No,Rural,29891,Low,4068,Yes
+35,National Insurance Co. vs Rajesh Kumar,Motor Vehicle Accident,,31,34,Male,Sick,No,Rural,22947,High,98,
+36,Rahul Sharma vs State of Maharashtra,Motor Vehicle Accident,High,338,63,Female,,Yes,Urban,25202,,1558,Yes
+37,Sunrise Enterprises vs State of Delhi,Rent Dispute,High,118,24,Male,,No,Urban,29746,,1616,No
+38,Amit Patel vs Neha Gupta,Consumer Protection,Low,363,65,Other,Sick,No,Rural,46450,High,2655,
+39,Global Tech Solutions vs Ramesh Singh,Matrimonial Dispute,High,29,38,Male,,No,Rural,46552,Medium,2765,Yes
+40,The People vs Mohan Joshi,Traffic Violation,Low,65,35,Female,Sick,No,Urban,45535,,675,No
+41,Sita Devi vs Ram Kumar,Environmental Violation,,6,59,Female,Sick,No,Urban,7810,,4615,
+42,The People vs Mohan Joshi,Theft,High,233,52,Other,Healthy,No,Urban,10141,Low,264,No
+43,ABC vs Union of India,Theft,Medium,161,56,Female,Critical,No,Urban,32952,High,1956,No
+44,National Insurance Co. vs Rajesh Kumar,Motor Vehicle Accident,High,162,42,Female,Sick,No,Rural,22024,Low,2859,Yes
+45,Sita Devi vs Ram Kumar,Consumer Protection,Low,186,38,Other,Sick,No,Urban,48080,Low,2528,Yes
+46,Sita Devi vs Ram Kumar,Contract Dispute,,338,43,Female,Healthy,Yes,Rural,5404,High,283,
+47,Prakash Associates vs Rani Sharma,Property Dispute,Medium,103,67,Male,Sick,No,Urban,6974,Medium,4337,Yes
+48,Prakash Associates vs Rani Sharma,Property Dispute,High,363,21,Male,Healthy,No,Urban,9369,High,970,Yes
+49,Sunrise Enterprises vs State of Delhi,Environmental Violation,Low,193,51,Male,,Yes,Urban,33506,,3638,
+50,National Insurance Co. vs Rajesh Kumar,Contract Dispute,,183,27,Other,Healthy,No,Urban,26691,Low,918,
+51,Prakash Associates vs Rani Sharma,Matrimonial Dispute,Low,158,47,Male,Critical,Yes,Rural,37698,Low,2671,No
+52,National Insurance Co. vs Rajesh Kumar,Environmental Violation,Low,36,46,Male,Healthy,No,Rural,28350,Medium,1656,No
+53,The People vs Mohan Joshi,Rent Dispute,High,271,65,Male,Healthy,No,Rural,37303,,2602,No
+54,Prakash Associates vs Rani Sharma,Motor Vehicle Accident,High,248,36,Male,Critical,No,Rural,41254,Medium,2308,
+55,Prakash Associates vs Rani Sharma,Contract Dispute,High,100,18,Other,Sick,Yes,Rural,43711,Medium,4423,Yes
+56,The People vs Mohan Joshi,Bank Check Bounce,,105,64,Other,Sick,No,Urban,27468,High,3079,
+57,Global Tech Solutions vs Ramesh Singh,Bank Check Bounce,,219,20,Male,Critical,No,Urban,37949,High,4499,Yes
+58,Amit Patel vs Neha Gupta,Consumer Protection,Low,209,58,Male,Critical,Yes,Rural,27203,High,1557,
+59,Rahul Sharma vs State of Maharashtra,Contract Dispute,High,320,63,Female,Healthy,No,Rural,39583,High,3477,No
+60,Prakash Associates vs Rani Sharma,Traffic Violation,High,145,25,Female,Critical,No,Rural,5589,Medium,4875,Yes
+61,Kiran Enterprises vs Rakesh Kumar,Consumer Protection,High,135,58,Other,Critical,No,Rural,22551,High,4836,No
+62,Sita Devi vs Ram Kumar,Contract Dispute,High,243,55,Male,Critical,No,Urban,22602,,1821,No
+63,Global Tech Solutions vs Ramesh Singh,Traffic Violation,Low,258,23,Male,Critical,Yes,Urban,22166,,417,
+64,Global Tech Solutions vs Ramesh Singh,Traffic Violation,Low,107,50,Other,,No,Rural,16838,Medium,2103,Yes
+65,Sita Devi vs Ram Kumar,Theft,Low,295,63,Other,Sick,Yes,Urban,23235,High,1982,No
+66,National Insurance Co. vs Rajesh Kumar,Motor Vehicle Accident,High,239,23,Male,Sick,Yes,Urban,43342,Medium,1664,Yes
+67,Rahul Sharma vs State of Maharashtra,Contract Dispute,Low,70,67,Other,Critical,Yes,Rural,35751,,259,
+68,Rahul Sharma vs State of Maharashtra,Theft,Medium,308,19,Female,Sick,Yes,Urban,17398,Medium,1627,Yes
+69,National Insurance Co. vs Rajesh Kumar,Contract Dispute,Medium,300,62,Female,Healthy,Yes,Urban,46993,High,2914,Yes
+70,Prakash Associates vs Rani Sharma,Consumer Protection,High,63,52,Other,Critical,Yes,Rural,14109,High,82,
+71,Sita Devi vs Ram Kumar,Property Dispute,Medium,160,67,Female,Critical,No,Rural,20664,,49,No
+72,National Insurance Co. vs Rajesh Kumar,Environmental Violation,,144,67,Other,Healthy,No,Rural,46153,Low,884,Yes
+73,Rahul Sharma vs State of Maharashtra,Matrimonial Dispute,,346,22,Male,Critical,No,Rural,4018,Low,4488,Yes
+74,Sunrise Enterprises vs State of Delhi,Rent Dispute,High,357,50,Female,Critical,No,Rural,37092,Low,1935,Yes
+75,The People vs Mohan Joshi,Bank Check Bounce,Low,329,25,Male,Healthy,Yes,Urban,35829,,1827,Yes
+76,The People vs Mohan Joshi,Rent Dispute,Medium,213,47,Male,,Yes,Rural,48690,Low,2575,
+77,Sita Devi vs Ram Kumar,Motor Vehicle Accident,Low,147,46,Other,Sick,No,Urban,42510,Low,2726,No
+78,XYZ Pvt Ltd vs John Doe,Property Dispute,Medium,155,45,Other,,Yes,Urban,38435,,288,No
+79,Rahul Sharma vs State of Maharashtra,Motor Vehicle Accident,Medium,84,70,Other,,No,Urban,25268,Medium,2672,Yes
+80,Rahul Sharma vs State of Maharashtra,Motor Vehicle Accident,Medium,130,51,Male,Critical,Yes,Urban,19889,High,4425,Yes
+81,Amit Patel vs Neha Gupta,Bank Check Bounce,,61,57,Female,Critical,No,Urban,18597,Low,4842,Yes
+82,ABC vs Union of India,Motor Vehicle Accident,High,341,62,Female,Critical,Yes,Urban,35456,Medium,1714,Yes
+83,Prakash Associates vs Rani Sharma,Matrimonial Dispute,Low,301,30,Male,Sick,Yes,Rural,29645,,4692,Yes
+84,Mohan Lal vs Pooja Mehta,Traffic Violation,High,221,42,Female,Healthy,Yes,Rural,30693,Low,1236,
+85,ABC vs Union of India,Traffic Violation,,339,24,Female,,No,Urban,24386,High,2396,
+86,Rahul Sharma vs State of Maharashtra,Property Dispute,High,292,37,Other,Critical,Yes,Urban,44039,High,4599,
+87,Global Tech Solutions vs Ramesh Singh,Traffic Violation,High,164,40,Other,Sick,Yes,Urban,16101,,1512,
+88,XYZ Pvt Ltd vs John Doe,Rent Dispute,,23,62,Other,Sick,No,Urban,42317,Low,2017,Yes
+89,XYZ Pvt Ltd vs John Doe,Environmental Violation,Low,335,29,Male,,No,Rural,36023,High,1613,No
+90,Sita Devi vs Ram Kumar,Contract Dispute,High,151,48,Other,Critical,Yes,Rural,13535,Low,4708,Yes
+91,ABC vs Union of India,Rent Dispute,Medium,307,30,Male,,No,Urban,28013,Low,2041,
+92,Mohan Lal vs Pooja Mehta,Contract Dispute,,210,63,Female,Sick,No,Rural,35140,Medium,2329,Yes
+93,Kiran Enterprises vs Rakesh Kumar,Contract Dispute,,55,48,Male,Healthy,Yes,Urban,45199,High,4288,Yes
+94,Sita Devi vs Ram Kumar,Consumer Protection,Medium,325,21,Male,Sick,No,Urban,46843,Low,4141,
+95,Prakash Associates vs Rani Sharma,Theft,Medium,69,37,Female,Healthy,No,Urban,23476,Low,1435,
+96,Sunrise Enterprises vs State of Delhi,Bank Check Bounce,High,255,21,Female,Sick,No,Rural,8218,High,925,Yes
+97,Mohan Lal vs Pooja Mehta,Bank Check Bounce,Medium,238,30,Other,Healthy,No,Urban,12841,,2154,Yes
+98,The People vs Mohan Joshi,Theft,Medium,211,44,Other,,Yes,Urban,47101,Medium,645,Yes
+99,National Insurance Co. vs Rajesh Kumar,Motor Vehicle Accident,High,15,63,Male,Critical,Yes,Rural,36091,Medium,4223,Yes
+100,Global Tech Solutions vs Ramesh Singh,Rent Dispute,Low,340,26,Female,Sick,Yes,Urban,48585,Low,1601,Yes
+101,National Insurance Co. vs Rajesh Kumar,Bank Check Bounce,Low,254,32,Other,Healthy,No,Rural,5790,,4846,Yes
+102,National Insurance Co. vs Rajesh Kumar,Contract Dispute,Medium,301,70,Female,Healthy,No,Rural,37559,Low,74,No
+103,Amit Patel vs Neha Gupta,Environmental Violation,Medium,184,25,Other,Healthy,No,Urban,45462,Medium,4753,Yes
+104,Prakash Associates vs Rani Sharma,Consumer Protection,High,10,19,Male,Critical,Yes,Urban,44668,Low,3335,No
+105,National Insurance Co. vs Rajesh Kumar,Contract Dispute,Low,154,44,Male,Critical,Yes,Urban,32259,Low,719,
+106,Global Tech Solutions vs Ramesh Singh,Motor Vehicle Accident,Medium,148,34,Other,Sick,Yes,Rural,35807,Medium,4796,
+107,Sita Devi vs Ram Kumar,Theft,High,115,44,Other,Critical,Yes,Urban,15387,Medium,3081,No
+108,Amit Patel vs Neha Gupta,Rent Dispute,Low,152,58,Other,Healthy,Yes,Urban,38553,High,1316,Yes
+109,Global Tech Solutions vs Ramesh Singh,Contract Dispute,Medium,116,44,Male,,Yes,Rural,34556,,783,No
+110,ABC vs Union of India,Environmental Violation,,263,23,Other,Sick,Yes,Urban,25926,Medium,2672,Yes
+111,Amit Patel vs Neha Gupta,Matrimonial Dispute,Medium,104,23,Female,Critical,No,Rural,29100,High,4841,
+112,Sita Devi vs Ram Kumar,Matrimonial Dispute,Low,302,27,Other,,No,Rural,39507,High,2380,No
+113,Sita Devi vs Ram Kumar,Consumer Protection,High,24,31,Female,Healthy,Yes,Rural,2821,Low,3383,No
+114,The People vs Mohan Joshi,Rent Dispute,Medium,232,31,Female,Sick,Yes,Urban,22605,Low,1763,No
+115,National Insurance Co. vs Rajesh Kumar,Environmental Violation,High,109,18,Female,,Yes,Urban,13174,High,3108,No
+116,Amit Patel vs Neha Gupta,Environmental Violation,,111,39,Female,Critical,No,Urban,21194,High,776,No
+117,Kiran Enterprises vs Rakesh Kumar,Environmental Violation,High,91,25,Female,Sick,Yes,Urban,26266,Low,3893,No
+118,Amit Patel vs Neha Gupta,Traffic Violation,Medium,139,44,Other,Critical,No,Rural,47490,Medium,3929,
+119,Kiran Enterprises vs Rakesh Kumar,Traffic Violation,,248,41,Male,,No,Urban,37425,High,3246,
+120,Global Tech Solutions vs Ramesh Singh,Matrimonial Dispute,Low,245,62,Other,,Yes,Urban,20789,Low,1991,Yes
+121,ABC vs Union of India,Matrimonial Dispute,,168,27,Male,Healthy,No,Rural,49412,,934,No
+122,Amit Patel vs Neha Gupta,Property Dispute,Medium,210,45,Male,Sick,Yes,Urban,31886,,1090,
+123,Prakash Associates vs Rani Sharma,Contract Dispute,,72,41,Female,,No,Urban,31895,Medium,3762,Yes
+124,Kiran Enterprises vs Rakesh Kumar,Motor Vehicle Accident,Low,125,54,Male,Sick,Yes,Rural,26372,Low,1278,No
+125,Kiran Enterprises vs Rakesh Kumar,Bank Check Bounce,Low,334,48,Other,Healthy,No,Urban,45544,Low,2878,Yes
+126,Prakash Associates vs Rani Sharma,Environmental Violation,Medium,29,40,Male,,No,Rural,14061,Medium,1789,Yes
+127,Prakash Associates vs Rani Sharma,Theft,,133,68,Female,,Yes,Urban,29442,Low,4810,
+128,Global Tech Solutions vs Ramesh Singh,Theft,,163,51,Female,Critical,Yes,Urban,31824,Medium,916,Yes
+129,Sunrise Enterprises vs State of Delhi,Property Dispute,Medium,158,61,Female,,No,Urban,35627,Medium,4934,
+130,Sita Devi vs Ram Kumar,Bank Check Bounce,Low,29,43,Other,,No,Rural,29933,High,459,
+131,Mohan Lal vs Pooja Mehta,Property Dispute,Medium,261,37,Other,Healthy,Yes,Rural,19998,Medium,2144,No
+132,ABC vs Union of India,Environmental Violation,Low,277,22,Other,,No,Rural,28060,,2471,Yes
+133,The People vs Mohan Joshi,Theft,Medium,206,55,Other,Sick,No,Rural,17813,High,2308,Yes
+134,Kiran Enterprises vs Rakesh Kumar,Contract Dispute,High,258,61,Male,Healthy,Yes,Rural,18575,High,1443,
+135,Amit Patel vs Neha Gupta,Matrimonial Dispute,Low,148,37,Other,,Yes,Rural,28296,Medium,916,
+136,The People vs Mohan Joshi,Environmental Violation,High,241,36,Other,Healthy,Yes,Rural,15869,Low,3177,Yes
+137,Mohan Lal vs Pooja Mehta,Motor Vehicle Accident,,223,35,Male,,Yes,Urban,18510,High,1020,No
+138,The People vs Mohan Joshi,Matrimonial Dispute,Low,8,44,Other,Sick,No,Rural,47081,Low,941,
+139,The People vs Mohan Joshi,Rent Dispute,Medium,286,50,Male,,No,Urban,6653,Medium,2421,Yes
+140,Kiran Enterprises vs Rakesh Kumar,Motor Vehicle Accident,Low,54,43,Male,Sick,No,Urban,15084,,4529,No
+141,Sita Devi vs Ram Kumar,Matrimonial Dispute,,320,23,Female,Healthy,No,Rural,19336,,4236,No
+142,The People vs Mohan Joshi,Matrimonial Dispute,High,77,30,Male,,Yes,Urban,27772,Low,4589,Yes
+143,XYZ Pvt Ltd vs John Doe,Property Dispute,Medium,33,32,Female,,Yes,Rural,11482,High,3078,No
+144,Rahul Sharma vs State of Maharashtra,Environmental Violation,Medium,216,53,Female,Healthy,No,Urban,37246,Medium,4992,No
+145,Amit Patel vs Neha Gupta,Matrimonial Dispute,,359,47,Female,Healthy,No,Rural,30013,,2319,Yes
+146,The People vs Mohan Joshi,Property Dispute,,140,43,Male,Sick,No,Urban,19935,Medium,3319,Yes
+147,Amit Patel vs Neha Gupta,Matrimonial Dispute,,333,22,Other,,Yes,Urban,40625,Medium,3500,No
+148,Mohan Lal vs Pooja Mehta,Rent Dispute,High,186,63,Male,,Yes,Urban,9223,,2033,Yes
+149,Rahul Sharma vs State of Maharashtra,Matrimonial Dispute,Medium,28,49,Male,Critical,No,Urban,22321,Low,2011,No
+150,Prakash Associates vs Rani Sharma,Contract Dispute,Medium,313,56,Male,Critical,Yes,Rural,1103,Low,508,
+151,Kiran Enterprises vs Rakesh Kumar,Contract Dispute,High,309,24,Female,Sick,Yes,Urban,18314,Medium,4555,Yes
+152,XYZ Pvt Ltd vs John Doe,Matrimonial Dispute,Medium,200,65,Female,Sick,Yes,Rural,46315,,2623,No
+153,XYZ Pvt Ltd vs John Doe,Bank Check Bounce,,316,60,Male,Sick,No,Rural,42090,Low,3220,Yes
+154,National Insurance Co. vs Rajesh Kumar,Contract Dispute,Medium,13,36,Other,Critical,Yes,Rural,19947,Medium,120,
+155,ABC vs Union of India,Motor Vehicle Accident,Low,68,41,Female,Sick,Yes,Rural,10078,Medium,1551,
+156,Kiran Enterprises vs Rakesh Kumar,Traffic Violation,High,218,24,Male,Critical,No,Rural,15987,High,2567,
+157,XYZ Pvt Ltd vs John Doe,Theft,Low,136,60,Female,,Yes,Rural,31603,,306,
+158,XYZ Pvt Ltd vs John Doe,Environmental Violation,Low,63,54,Female,Critical,No,Rural,23002,Low,3172,No
+159,The People vs Mohan Joshi,Rent Dispute,Medium,101,22,Male,Sick,No,Urban,8071,,4662,
+160,Rahul Sharma vs State of Maharashtra,Environmental Violation,,124,70,Other,Healthy,No,Rural,22776,Low,3965,Yes
+161,Rahul Sharma vs State of Maharashtra,Property Dispute,Medium,103,40,Other,Sick,Yes,Rural,6588,High,1483,
+162,Amit Patel vs Neha Gupta,Rent Dispute,Medium,187,39,Male,,Yes,Rural,36638,Low,3340,Yes
+163,National Insurance Co. vs Rajesh Kumar,Property Dispute,,51,28,Male,Critical,Yes,Urban,10439,,2227,
+164,Amit Patel vs Neha Gupta,Rent Dispute,High,311,68,Female,,No,Rural,1619,Low,763,
+165,Prakash Associates vs Rani Sharma,Contract Dispute,Low,28,27,Other,Sick,No,Urban,14628,High,4634,No
+166,The People vs Mohan Joshi,Bank Check Bounce,Low,245,36,Other,,No,Rural,18658,Low,4275,
+167,XYZ Pvt Ltd vs John Doe,Contract Dispute,,188,33,Other,Sick,Yes,Urban,21825,Medium,911,
+168,Amit Patel vs Neha Gupta,Rent Dispute,,16,45,Male,Healthy,Yes,Rural,42386,,2616,
+169,Rahul Sharma vs State of Maharashtra,Consumer Protection,High,302,48,Other,Healthy,No,Urban,16540,,2446,
+170,Sita Devi vs Ram Kumar,Motor Vehicle Accident,High,294,37,Female,Critical,No,Rural,5009,,1766,No
+171,Sunrise Enterprises vs State of Delhi,Property Dispute,Medium,365,25,Female,Sick,Yes,Rural,2374,High,3614,
+172,National Insurance Co. vs Rajesh Kumar,Consumer Protection,Medium,195,70,Male,Sick,No,Urban,1751,High,4780,Yes
+173,XYZ Pvt Ltd vs John Doe,Traffic Violation,High,11,26,Other,Critical,No,Urban,48135,High,3221,
+174,Sita Devi vs Ram Kumar,Environmental Violation,Low,174,32,Other,Sick,Yes,Rural,17369,Low,1715,No
+175,XYZ Pvt Ltd vs John Doe,Environmental Violation,Low,122,57,Male,Healthy,Yes,Urban,29639,Low,3113,No
+176,XYZ Pvt Ltd vs John Doe,Traffic Violation,High,86,43,Male,Critical,No,Rural,22929,Medium,533,Yes
+177,The People vs Mohan Joshi,Consumer Protection,Low,12,61,Other,Healthy,Yes,Urban,9894,,4528,No
+178,XYZ Pvt Ltd vs John Doe,Matrimonial Dispute,Low,204,51,Other,,No,Urban,20025,Medium,2009,No
+179,Global Tech Solutions vs Ramesh Singh,Traffic Violation,High,335,33,Female,Healthy,Yes,Rural,33777,,1022,No
+180,Rahul Sharma vs State of Maharashtra,Motor Vehicle Accident,Low,318,26,Male,Critical,Yes,Urban,45023,Medium,4034,Yes
+181,Amit Patel vs Neha Gupta,Property Dispute,,256,64,Other,Healthy,No,Urban,21094,High,33,Yes
+182,Sunrise Enterprises vs State of Delhi,Theft,High,92,28,Other,Critical,Yes,Urban,4227,Low,1676,No
+183,Sita Devi vs Ram Kumar,Environmental Violation,Low,183,50,Other,,No,Rural,37371,Low,894,Yes
+184,ABC vs Union of India,Consumer Protection,,105,23,Female,Sick,Yes,Rural,24375,,3274,Yes
+185,National Insurance Co. vs Rajesh Kumar,Rent Dispute,High,286,35,Other,Healthy,No,Rural,34370,,1828,
+186,Kiran Enterprises vs Rakesh Kumar,Bank Check Bounce,Medium,328,60,Female,Critical,Yes,Rural,26401,High,3097,
+187,Prakash Associates vs Rani Sharma,Bank Check Bounce,High,274,65,Female,Sick,No,Urban,26093,High,3773,No
+188,Kiran Enterprises vs Rakesh Kumar,Property Dispute,,130,27,Other,Healthy,No,Urban,17206,,3714,
+189,ABC vs Union of India,Matrimonial Dispute,High,134,57,Male,Healthy,Yes,Urban,45633,,2994,Yes
+190,Sita Devi vs Ram Kumar,Bank Check Bounce,Low,177,45,Other,Healthy,Yes,Rural,14284,Low,3256,No
+191,Rahul Sharma vs State of Maharashtra,Bank Check Bounce,,146,21,Other,Sick,No,Urban,16274,Low,1085,No
+192,ABC vs Union of India,Rent Dispute,High,184,32,Female,Critical,Yes,Rural,29185,,4004,Yes
+193,Rahul Sharma vs State of Maharashtra,Property Dispute,Low,71,24,Female,Sick,Yes,Urban,3239,,2025,
+194,The People vs Mohan Joshi,Environmental Violation,,188,61,Other,Sick,Yes,Rural,1657,Low,1849,No
+195,XYZ Pvt Ltd vs John Doe,Theft,,141,40,Female,Healthy,Yes,Urban,34537,,329,Yes
+196,National Insurance Co. vs Rajesh Kumar,Traffic Violation,Low,25,34,Female,Critical,No,Urban,45321,High,1610,Yes
+197,Amit Patel vs Neha Gupta,Property Dispute,High,357,54,Male,Sick,Yes,Urban,26902,Low,1892,
+198,Prakash Associates vs Rani Sharma,Theft,,39,54,Other,Healthy,No,Urban,10505,Low,4993,No
+199,Mohan Lal vs Pooja Mehta,Matrimonial Dispute,Medium,9,37,Other,Sick,Yes,Rural,44107,,1487,
+200,Mohan Lal vs Pooja Mehta,Matrimonial Dispute,Medium,277,42,Female,,Yes,Urban,2164,Medium,3624,
+201,XYZ Pvt Ltd vs John Doe,Bank Check Bounce,,28,56,Male,,Yes,Rural,33230,,4085,No
+202,Sunrise Enterprises vs State of Delhi,Consumer Protection,High,163,48,Other,Healthy,Yes,Rural,1453,High,3511,
+203,Sita Devi vs Ram Kumar,Rent Dispute,High,362,49,Female,Critical,Yes,Rural,49894,,2347,No
+204,XYZ Pvt Ltd vs John Doe,Rent Dispute,Low,62,52,Male,Sick,No,Rural,42165,,712,
+205,XYZ Pvt Ltd vs John Doe,Bank Check Bounce,Low,340,22,Male,Critical,Yes,Rural,32637,High,449,
+206,Mohan Lal vs Pooja Mehta,Matrimonial Dispute,High,280,68,Female,Healthy,No,Rural,27634,Medium,3880,No
+207,Sita Devi vs Ram Kumar,Property Dispute,Low,344,39,Male,Healthy,Yes,Rural,23559,High,826,No
+208,XYZ Pvt Ltd vs John Doe,Traffic Violation,,198,40,Other,Critical,Yes,Urban,38245,Low,3777,No
+209,The People vs Mohan Joshi,Theft,High,29,52,Male,,Yes,Rural,37249,High,880,Yes
+210,Amit Patel vs Neha Gupta,Environmental Violation,High,65,46,Other,Sick,Yes,Rural,46164,High,1054,
+211,Prakash Associates vs Rani Sharma,Environmental Violation,High,325,55,Male,Healthy,Yes,Urban,16335,Medium,1242,No
+212,Sunrise Enterprises vs State of Delhi,Motor Vehicle Accident,Medium,264,57,Male,Sick,No,Rural,5947,High,817,Yes
+213,Sita Devi vs Ram Kumar,Contract Dispute,Low,294,21,Other,Critical,Yes,Rural,20455,Medium,786,Yes
+214,Global Tech Solutions vs Ramesh Singh,Traffic Violation,,200,28,Female,,Yes,Urban,13712,,139,
+215,Global Tech Solutions vs Ramesh Singh,Rent Dispute,Low,237,65,Male,,No,Rural,37688,Medium,1669,
+216,Global Tech Solutions vs Ramesh Singh,Motor Vehicle Accident,,48,62,Other,Sick,No,Urban,45301,High,2787,Yes
+217,Amit Patel vs Neha Gupta,Rent Dispute,Low,233,48,Other,Critical,Yes,Urban,18857,Medium,1785,Yes
+218,National Insurance Co. vs Rajesh Kumar,Consumer Protection,,113,70,Other,,Yes,Urban,6230,High,1604,Yes
+219,Sita Devi vs Ram Kumar,Traffic Violation,,317,51,Male,,Yes,Rural,29116,High,4864,No
+220,Sita Devi vs Ram Kumar,Rent Dispute,,55,59,Other,Healthy,No,Rural,9947,High,2925,No
+221,Prakash Associates vs Rani Sharma,Traffic Violation,Low,120,66,Female,Sick,No,Urban,37952,Low,2245,No
+222,Sunrise Enterprises vs State of Delhi,Contract Dispute,High,153,43,Female,,Yes,Urban,1359,High,1492,
+223,National Insurance Co. vs Rajesh Kumar,Theft,,187,68,Female,Sick,Yes,Rural,16863,Low,2135,
+224,The People vs Mohan Joshi,Rent Dispute,,108,42,Other,Healthy,No,Urban,1658,High,2096,
+225,Amit Patel vs Neha Gupta,Property Dispute,Medium,313,26,Male,Healthy,Yes,Urban,38034,Medium,534,
+226,The People vs Mohan Joshi,Motor Vehicle Accident,,77,22,Female,Critical,Yes,Rural,8433,Low,3459,Yes
+227,ABC vs Union of India,Theft,,27,42,Male,Healthy,No,Urban,9132,Medium,3417,No
+228,The People vs Mohan Joshi,Environmental Violation,,189,59,Other,,No,Rural,46068,Low,3019,Yes
+229,Sita Devi vs Ram Kumar,Matrimonial Dispute,High,250,51,Female,Healthy,No,Rural,27692,,4904,No
+230,Sunrise Enterprises vs State of Delhi,Traffic Violation,Medium,179,42,Other,,No,Urban,30766,Medium,2770,No
+231,Sunrise Enterprises vs State of Delhi,Property Dispute,High,16,62,Male,,No,Rural,8228,,3791,No
+232,Kiran Enterprises vs Rakesh Kumar,Theft,Medium,257,38,Other,Sick,No,Urban,18935,Medium,1452,
+233,Amit Patel vs Neha Gupta,Bank Check Bounce,,347,26,Female,Critical,Yes,Rural,13839,Low,3799,No
+234,Mohan Lal vs Pooja Mehta,Rent Dispute,High,252,21,Female,Sick,Yes,Urban,4444,,3803,Yes
+235,Kiran Enterprises vs Rakesh Kumar,Bank Check Bounce,,189,26,Male,Healthy,Yes,Rural,32285,,3368,No
+236,Sita Devi vs Ram Kumar,Consumer Protection,Low,144,70,Female,,Yes,Rural,10646,Low,2727,Yes
+237,Global Tech Solutions vs Ramesh Singh,Matrimonial Dispute,Low,262,25,Male,Critical,No,Urban,44005,Low,2286,
+238,Mohan Lal vs Pooja Mehta,Contract Dispute,,107,20,Male,,Yes,Urban,29168,,2395,
+239,Amit Patel vs Neha Gupta,Property Dispute,High,207,70,Male,Healthy,Yes,Rural,32086,,1381,Yes
+240,Mohan Lal vs Pooja Mehta,Traffic Violation,Low,275,23,Female,Healthy,No,Urban,3656,,3366,
+241,National Insurance Co. vs Rajesh Kumar,Matrimonial Dispute,,63,44,Male,,Yes,Urban,7451,High,983,
+242,Mohan Lal vs Pooja Mehta,Theft,,263,67,Male,Sick,No,Rural,26730,Medium,3352,Yes
+243,National Insurance Co. vs Rajesh Kumar,Contract Dispute,,281,50,Other,,No,Urban,47067,Medium,4203,Yes
+244,XYZ Pvt Ltd vs John Doe,Theft,,190,27,Male,Healthy,No,Rural,12257,,4323,
+245,Kiran Enterprises vs Rakesh Kumar,Bank Check Bounce,Medium,280,31,Female,Healthy,No,Rural,5244,,2900,No
+246,The People vs Mohan Joshi,Theft,,124,21,Female,Sick,Yes,Urban,13583,,3740,No
+247,Global Tech Solutions vs Ramesh Singh,Environmental Violation,Medium,317,70,Female,,No,Rural,18465,Low,807,Yes
+248,Prakash Associates vs Rani Sharma,Rent Dispute,High,215,18,Female,,Yes,Rural,13797,,2528,
+249,National Insurance Co. vs Rajesh Kumar,Environmental Violation,,296,64,Female,,No,Urban,16652,Low,1005,No
+250,ABC vs Union of India,Traffic Violation,,260,59,Other,Sick,No,Rural,9212,Medium,4109,No
+251,Rahul Sharma vs State of Maharashtra,Contract Dispute,Low,143,60,Male,Healthy,Yes,Rural,38658,Medium,4572,Yes
+252,Global Tech Solutions vs Ramesh Singh,Motor Vehicle Accident,High,57,70,Female,Healthy,No,Urban,32995,High,3200,Yes
+253,Sunrise Enterprises vs State of Delhi,Traffic Violation,,117,28,Female,,No,Rural,16387,,1026,No
+254,Amit Patel vs Neha Gupta,Environmental Violation,Low,319,18,Female,,No,Urban,28235,,2295,No
+255,Mohan Lal vs Pooja Mehta,Motor Vehicle Accident,Low,56,35,Male,,No,Rural,46334,,3965,Yes
+256,Amit Patel vs Neha Gupta,Matrimonial Dispute,High,168,50,Male,Sick,No,Urban,44459,High,4575,Yes
+257,Sunrise Enterprises vs State of Delhi,Traffic Violation,,26,61,Female,Healthy,Yes,Urban,30784,High,2618,Yes
+258,National Insurance Co. vs Rajesh Kumar,Consumer Protection,,340,69,Female,Healthy,No,Urban,47387,,4505,
+259,Sita Devi vs Ram Kumar,Consumer Protection,Medium,7,34,Female,Critical,No,Rural,21989,,2494,
+260,Kiran Enterprises vs Rakesh Kumar,Theft,Medium,95,36,Male,Sick,Yes,Rural,40744,High,4689,No
+261,Amit Patel vs Neha Gupta,Traffic Violation,Low,102,59,Male,Sick,No,Rural,4077,High,1595,No
+262,Amit Patel vs Neha Gupta,Traffic Violation,,8,47,Male,,No,Urban,30769,Low,2264,
+263,Sita Devi vs Ram Kumar,Consumer Protection,,311,19,Male,,Yes,Rural,25520,,2831,No
+264,Rahul Sharma vs State of Maharashtra,Bank Check Bounce,Low,299,23,Female,Healthy,No,Urban,33117,High,4151,
+265,XYZ Pvt Ltd vs John Doe,Environmental Violation,High,354,42,Female,Critical,Yes,Urban,47475,High,2502,Yes
+266,National Insurance Co. vs Rajesh Kumar,Traffic Violation,Medium,264,48,Female,Critical,No,Urban,16444,High,831,Yes
+267,National Insurance Co. vs Rajesh Kumar,Traffic Violation,Medium,101,38,Female,Healthy,Yes,Urban,47083,,2077,Yes
+268,Kiran Enterprises vs Rakesh Kumar,Traffic Violation,,52,34,Other,Healthy,No,Rural,33103,Low,2014,Yes
+269,Mohan Lal vs Pooja Mehta,Contract Dispute,High,59,25,Female,,Yes,Rural,34518,High,1296,Yes
+270,Amit Patel vs Neha Gupta,Rent Dispute,Low,303,19,Female,Healthy,Yes,Urban,17169,High,441,
+271,Kiran Enterprises vs Rakesh Kumar,Rent Dispute,High,15,61,Male,Healthy,Yes,Urban,1216,,2844,Yes
+272,Sunrise Enterprises vs State of Delhi,Property Dispute,,149,35,Other,Sick,Yes,Urban,24159,Medium,1875,
+273,National Insurance Co. vs Rajesh Kumar,Environmental Violation,Medium,39,26,Male,Critical,Yes,Rural,11401,,4556,No
+274,Mohan Lal vs Pooja Mehta,Contract Dispute,High,365,20,Female,Healthy,Yes,Rural,49520,Medium,367,No
+275,Rahul Sharma vs State of Maharashtra,Property Dispute,Low,39,32,Male,Healthy,Yes,Urban,23934,Medium,4605,
+276,Prakash Associates vs Rani Sharma,Motor Vehicle Accident,,136,43,Other,Sick,No,Urban,21593,Medium,759,
+277,XYZ Pvt Ltd vs John Doe,Motor Vehicle Accident,,92,34,Male,,Yes,Rural,8161,High,1394,No
+278,Mohan Lal vs Pooja Mehta,Traffic Violation,Low,251,36,Female,,No,Rural,38332,,1018,Yes
+279,Rahul Sharma vs State of Maharashtra,Traffic Violation,,151,58,Other,,No,Urban,10693,High,3424,
+280,Sunrise Enterprises vs State of Delhi,Bank Check Bounce,Medium,207,23,Male,Sick,No,Rural,32114,High,393,No
+281,The People vs Mohan Joshi,Bank Check Bounce,High,219,19,Female,Sick,No,Rural,47114,Low,2478,Yes
+282,Sita Devi vs Ram Kumar,Theft,Medium,76,60,Male,Critical,No,Urban,15345,High,3474,
+283,The People vs Mohan Joshi,Rent Dispute,Medium,278,37,Other,Sick,No,Rural,13442,Medium,3929,Yes
+284,ABC vs Union of India,Consumer Protection,High,294,50,Female,Critical,Yes,Rural,25393,Medium,2729,Yes
+285,Sunrise Enterprises vs State of Delhi,Contract Dispute,,239,48,Other,Healthy,Yes,Rural,43120,Medium,1948,No
+286,National Insurance Co. vs Rajesh Kumar,Motor Vehicle Accident,High,219,42,Male,Healthy,No,Rural,26703,Low,2006,
+287,National Insurance Co. vs Rajesh Kumar,Traffic Violation,,309,48,Female,Sick,No,Rural,46665,Medium,4683,No
+288,The People vs Mohan Joshi,Traffic Violation,,157,55,Female,Healthy,No,Urban,9989,Low,4797,
+289,XYZ Pvt Ltd vs John Doe,Theft,High,151,19,Male,Healthy,Yes,Urban,39770,Low,687,
+290,XYZ Pvt Ltd vs John Doe,Property Dispute,High,247,47,Male,Sick,Yes,Urban,47743,High,2388,Yes
+291,Sunrise Enterprises vs State of Delhi,Bank Check Bounce,High,68,20,Female,Critical,Yes,Urban,3698,Medium,2584,Yes
+292,XYZ Pvt Ltd vs John Doe,Matrimonial Dispute,Low,259,33,Male,,No,Rural,8128,High,136,No
+293,ABC vs Union of India,Environmental Violation,Medium,203,50,Other,Critical,No,Rural,40619,,824,
+294,National Insurance Co. vs Rajesh Kumar,Contract Dispute,Medium,188,66,Female,,Yes,Rural,1277,Medium,329,No
+295,Mohan Lal vs Pooja Mehta,Contract Dispute,Low,278,68,Female,,No,Rural,37606,Medium,187,
+296,Prakash Associates vs Rani Sharma,Property Dispute,,27,45,Female,,No,Urban,36601,,2286,No
+297,National Insurance Co. vs Rajesh Kumar,Traffic Violation,Medium,202,25,Male,Sick,No,Urban,13057,Low,4744,Yes
+298,The People vs Mohan Joshi,Theft,Low,95,59,Female,Healthy,Yes,Rural,11040,,4309,Yes
+299,Prakash Associates vs Rani Sharma,Traffic Violation,High,44,44,Other,Critical,No,Rural,37383,Low,4722,Yes
+300,Sunrise Enterprises vs State of Delhi,Matrimonial Dispute,High,185,53,Female,,Yes,Urban,19436,Low,1309,Yes
+301,Sita Devi vs Ram Kumar,Theft,High,178,19,Other,Critical,No,Urban,33264,High,101,Yes
+302,Global Tech Solutions vs Ramesh Singh,Bank Check Bounce,High,147,65,Other,Sick,Yes,Rural,13186,Low,1295,No
+303,Mohan Lal vs Pooja Mehta,Property Dispute,Low,174,43,Other,Healthy,Yes,Urban,20647,,578,Yes
+304,Global Tech Solutions vs Ramesh Singh,Contract Dispute,Medium,233,69,Male,Critical,No,Urban,30787,Medium,1797,No
+305,Rahul Sharma vs State of Maharashtra,Bank Check Bounce,Medium,170,52,Male,Sick,Yes,Urban,42378,High,254,Yes
+306,National Insurance Co. vs Rajesh Kumar,Consumer Protection,High,129,30,Female,Sick,No,Urban,21125,,4063,Yes
+307,Kiran Enterprises vs Rakesh Kumar,Bank Check Bounce,Medium,70,66,Female,,No,Rural,4070,High,272,No
+308,ABC vs Union of India,Motor Vehicle Accident,High,261,28,Male,,Yes,Urban,21003,,990,No
+309,The People vs Mohan Joshi,Contract Dispute,Low,237,20,Other,Sick,Yes,Rural,5851,Low,4916,
+310,Mohan Lal vs Pooja Mehta,Rent Dispute,Low,355,31,Female,Healthy,Yes,Rural,32923,Low,3633,Yes
+311,National Insurance Co. vs Rajesh Kumar,Matrimonial Dispute,,160,20,Other,Critical,Yes,Rural,15113,Medium,2618,Yes
+312,ABC vs Union of India,Bank Check Bounce,,80,18,Other,Critical,Yes,Urban,29547,,97,Yes
+313,Sita Devi vs Ram Kumar,Motor Vehicle Accident,High,327,51,Male,Sick,No,Rural,33509,Low,3994,
+314,National Insurance Co. vs Rajesh Kumar,Property Dispute,High,82,29,Other,Healthy,No,Urban,32908,Medium,1952,Yes
+315,Kiran Enterprises vs Rakesh Kumar,Contract Dispute,,175,21,Male,Healthy,Yes,Urban,20248,Low,3061,
+316,Prakash Associates vs Rani Sharma,Traffic Violation,High,226,24,Male,,No,Rural,46788,High,1186,Yes
+317,Rahul Sharma vs State of Maharashtra,Traffic Violation,High,327,69,Other,Critical,No,Rural,7679,Low,1410,
+318,Kiran Enterprises vs Rakesh Kumar,Theft,Medium,350,58,Other,Critical,No,Rural,12316,High,1447,Yes
+319,ABC vs Union of India,Property Dispute,,324,44,Male,,Yes,Urban,13601,High,185,Yes
+320,ABC vs Union of India,Environmental Violation,,199,26,Other,Critical,No,Rural,44572,Medium,1653,Yes
+321,Rahul Sharma vs State of Maharashtra,Property Dispute,,28,38,Other,Sick,Yes,Urban,35094,Low,403,No
+322,Rahul Sharma vs State of Maharashtra,Matrimonial Dispute,Medium,208,57,Male,Sick,Yes,Rural,35359,Low,2506,Yes
+323,Mohan Lal vs Pooja Mehta,Motor Vehicle Accident,Low,83,67,Female,,Yes,Urban,4578,High,3800,Yes
+324,Global Tech Solutions vs Ramesh Singh,Rent Dispute,High,299,27,Female,,Yes,Rural,3929,,1567,
+325,Rahul Sharma vs State of Maharashtra,Consumer Protection,Low,14,21,Other,,No,Urban,10519,High,2530,Yes
+326,XYZ Pvt Ltd vs John Doe,Motor Vehicle Accident,Medium,270,52,Other,,Yes,Urban,41701,High,393,Yes
+327,XYZ Pvt Ltd vs John Doe,Rent Dispute,,24,47,Male,Sick,Yes,Urban,11207,High,156,
+328,Prakash Associates vs Rani Sharma,Matrimonial Dispute,High,72,63,Male,Healthy,Yes,Urban,20386,Medium,713,
+329,Amit Patel vs Neha Gupta,Matrimonial Dispute,High,152,36,Female,Healthy,No,Rural,46427,,1370,No
+330,Prakash Associates vs Rani Sharma,Matrimonial Dispute,Low,30,38,Other,Healthy,No,Urban,30684,,1471,Yes
+331,Amit Patel vs Neha Gupta,Matrimonial Dispute,Low,363,29,Male,Sick,No,Rural,6062,Low,3551,
+332,XYZ Pvt Ltd vs John Doe,Theft,,167,66,Other,Critical,Yes,Urban,10952,,1156,
+333,Kiran Enterprises vs Rakesh Kumar,Contract Dispute,,323,36,Other,Healthy,No,Urban,23763,Low,290,
+334,Global Tech Solutions vs Ramesh Singh,Environmental Violation,Medium,12,68,Male,Critical,No,Rural,12965,Medium,2857,
+335,The People vs Mohan Joshi,Property Dispute,Medium,235,54,Male,Critical,No,Urban,49129,Medium,4557,Yes
+336,National Insurance Co. vs Rajesh Kumar,Property Dispute,High,326,69,Other,Healthy,Yes,Rural,34721,,511,
+337,The People vs Mohan Joshi,Motor Vehicle Accident,Medium,145,53,Other,Sick,Yes,Rural,22841,Medium,4093,Yes
+338,The People vs Mohan Joshi,Contract Dispute,High,177,45,Female,Critical,Yes,Rural,4536,High,4088,
+339,Sita Devi vs Ram Kumar,Traffic Violation,Low,350,58,Female,Critical,Yes,Rural,31891,High,4680,Yes
+340,XYZ Pvt Ltd vs John Doe,Theft,High,194,68,Male,Sick,No,Rural,43999,High,2669,
+341,National Insurance Co. vs Rajesh Kumar,Traffic Violation,Low,89,26,Other,Healthy,No,Rural,16500,,3901,Yes
+342,Sita Devi vs Ram Kumar,Motor Vehicle Accident,Low,29,32,Other,Critical,Yes,Rural,35047,,3238,
+343,Rahul Sharma vs State of Maharashtra,Contract Dispute,Low,314,22,Male,,No,Rural,9904,High,3419,
+344,XYZ Pvt Ltd vs John Doe,Environmental Violation,,135,64,Male,Sick,No,Urban,42145,High,2341,Yes
+345,Amit Patel vs Neha Gupta,Theft,Medium,144,39,Other,Sick,No,Rural,17162,,2511,
+346,Global Tech Solutions vs Ramesh Singh,Matrimonial Dispute,High,151,42,Other,Critical,No,Urban,43921,,1027,
+347,Rahul Sharma vs State of Maharashtra,Bank Check Bounce,High,292,44,Other,Sick,Yes,Rural,31852,,2081,Yes
+348,Global Tech Solutions vs Ramesh Singh,Consumer Protection,Low,160,45,Male,Sick,No,Urban,13731,High,3012,
+349,XYZ Pvt Ltd vs John Doe,Rent Dispute,,359,45,Male,Sick,Yes,Urban,25720,Medium,3224,
+350,Amit Patel vs Neha Gupta,Rent Dispute,,324,19,Other,,Yes,Rural,40440,High,186,No
+351,Sunrise Enterprises vs State of Delhi,Contract Dispute,,297,20,Other,Critical,Yes,Rural,6806,Low,1478,Yes
+352,Sita Devi vs Ram Kumar,Property Dispute,High,53,55,Male,Sick,Yes,Rural,17980,High,1756,
+353,The People vs Mohan Joshi,Rent Dispute,Medium,112,65,Male,Healthy,No,Urban,6859,,3007,
+354,Rahul Sharma vs State of Maharashtra,Property Dispute,High,298,62,Male,Sick,No,Rural,36093,High,1508,No
+355,Sita Devi vs Ram Kumar,Contract Dispute,High,329,40,Other,Healthy,Yes,Rural,21949,,3797,Yes
+356,The People vs Mohan Joshi,Environmental Violation,High,209,54,Female,,No,Urban,24774,High,2004,
+357,Global Tech Solutions vs Ramesh Singh,Consumer Protection,High,295,45,Female,,Yes,Rural,22550,Medium,4356,No
+358,Prakash Associates vs Rani Sharma,Matrimonial Dispute,Low,345,52,Other,Critical,No,Urban,19984,Low,1183,Yes
+359,ABC vs Union of India,Consumer Protection,Low,207,48,Male,Sick,Yes,Urban,14682,Medium,2718,
+360,National Insurance Co. vs Rajesh Kumar,Rent Dispute,,329,44,Female,Critical,No,Urban,1547,Low,4627,
+361,Prakash Associates vs Rani Sharma,Bank Check Bounce,Medium,320,57,Other,,No,Urban,42084,High,4715,
+362,Prakash Associates vs Rani Sharma,Rent Dispute,Low,268,18,Female,,No,Rural,47285,Low,3083,Yes
+363,National Insurance Co. vs Rajesh Kumar,Matrimonial Dispute,Low,16,40,Other,Critical,No,Rural,14214,High,3438,Yes
+364,Global Tech Solutions vs Ramesh Singh,Rent Dispute,,161,59,Female,,No,Urban,3440,Low,255,Yes
+365,Kiran Enterprises vs Rakesh Kumar,Traffic Violation,,77,65,Other,Critical,No,Rural,19243,Low,4367,No
+366,Kiran Enterprises vs Rakesh Kumar,Environmental Violation,,335,68,Other,Critical,Yes,Rural,19956,High,4611,
+367,Sunrise Enterprises vs State of Delhi,Theft,Low,274,33,Male,Healthy,No,Rural,22855,Medium,3613,Yes
+368,Sita Devi vs Ram Kumar,Matrimonial Dispute,High,281,31,Other,,No,Rural,47917,High,1387,Yes
+369,ABC vs Union of India,Traffic Violation,High,119,43,Female,Sick,Yes,Rural,47274,Medium,2268,No
+370,Sita Devi vs Ram Kumar,Contract Dispute,,232,59,Other,Sick,Yes,Urban,35946,Medium,3609,Yes
+371,Prakash Associates vs Rani Sharma,Traffic Violation,High,285,53,Female,Critical,No,Rural,29082,High,1513,No
+372,Sunrise Enterprises vs State of Delhi,Rent Dispute,Medium,49,26,Female,Critical,Yes,Urban,45389,,910,
+373,National Insurance Co. vs Rajesh Kumar,Rent Dispute,Low,144,69,Female,Healthy,No,Rural,9434,,1042,Yes
+374,Rahul Sharma vs State of Maharashtra,Consumer Protection,,209,59,Female,Sick,Yes,Rural,33493,Medium,2376,Yes
+375,Global Tech Solutions vs Ramesh Singh,Bank Check Bounce,,119,70,Male,Healthy,No,Rural,37451,Low,1755,No
+376,Mohan Lal vs Pooja Mehta,Property Dispute,High,219,33,Other,Sick,Yes,Rural,37397,High,1703,
+377,Kiran Enterprises vs Rakesh Kumar,Theft,High,318,55,Male,Critical,Yes,Rural,24357,,1508,No
+378,Prakash Associates vs Rani Sharma,Bank Check Bounce,Medium,217,33,Female,Healthy,Yes,Rural,17670,,340,No
+379,XYZ Pvt Ltd vs John Doe,Matrimonial Dispute,High,92,44,Male,,No,Urban,16433,Medium,815,Yes
+380,Prakash Associates vs Rani Sharma,Traffic Violation,Medium,172,65,Female,,Yes,Rural,1871,,4264,No
+381,National Insurance Co. vs Rajesh Kumar,Environmental Violation,High,184,64,Other,Healthy,No,Urban,13608,Medium,3891,Yes
+382,Sunrise Enterprises vs State of Delhi,Theft,Medium,64,69,Other,Critical,Yes,Rural,44748,Low,2302,Yes
+383,Mohan Lal vs Pooja Mehta,Traffic Violation,High,314,33,Other,Sick,Yes,Urban,12093,Low,1714,
+384,Rahul Sharma vs State of Maharashtra,Rent Dispute,,330,32,Other,Sick,No,Urban,21278,High,4923,
+385,Rahul Sharma vs State of Maharashtra,Bank Check Bounce,Low,136,70,Other,,Yes,Rural,24619,Low,3427,
+386,Mohan Lal vs Pooja Mehta,Property Dispute,High,320,34,Female,Critical,Yes,Urban,26614,Medium,4972,
+387,Amit Patel vs Neha Gupta,Theft,Medium,88,64,Male,Healthy,No,Rural,24728,Low,543,Yes
+388,XYZ Pvt Ltd vs John Doe,Traffic Violation,Low,51,33,Male,Healthy,Yes,Rural,27404,Low,410,Yes
+389,National Insurance Co. vs Rajesh Kumar,Traffic Violation,Medium,11,36,Other,Critical,No,Rural,8527,Low,2153,Yes
+390,The People vs Mohan Joshi,Traffic Violation,High,229,51,Other,Critical,No,Urban,13184,Medium,2523,Yes
+391,Prakash Associates vs Rani Sharma,Theft,,161,44,Male,,Yes,Urban,34324,High,1380,Yes
+392,Sita Devi vs Ram Kumar,Motor Vehicle Accident,High,232,24,Other,Sick,No,Rural,25721,,1610,Yes
+393,Amit Patel vs Neha Gupta,Traffic Violation,Low,142,63,Other,Healthy,No,Rural,27625,High,437,No
+394,Global Tech Solutions vs Ramesh Singh,Traffic Violation,,233,35,Female,Critical,No,Rural,23541,,1331,
+395,Prakash Associates vs Rani Sharma,Environmental Violation,,217,30,Female,Critical,No,Urban,26357,Medium,1986,No
+396,Sita Devi vs Ram Kumar,Matrimonial Dispute,High,198,18,Other,,Yes,Rural,19149,Medium,3955,No
+397,Mohan Lal vs Pooja Mehta,Rent Dispute,,239,54,Female,Healthy,No,Rural,23781,High,4931,
+398,The People vs Mohan Joshi,Traffic Violation,High,206,55,Female,Healthy,Yes,Urban,15550,Low,4916,
+399,National Insurance Co. vs Rajesh Kumar,Matrimonial Dispute,,338,56,Other,Critical,Yes,Rural,39199,,379,No
+400,Prakash Associates vs Rani Sharma,Contract Dispute,,173,70,Female,Sick,Yes,Urban,21057,Medium,213,
+401,Rahul Sharma vs State of Maharashtra,Motor Vehicle Accident,High,145,52,Female,Critical,No,Urban,38179,Low,4000,
+402,Kiran Enterprises vs Rakesh Kumar,Contract Dispute,Low,176,58,Female,Sick,Yes,Rural,1980,Medium,1316,Yes
+403,Sita Devi vs Ram Kumar,Motor Vehicle Accident,High,346,45,Other,Sick,Yes,Urban,31726,Low,3776,
+404,Kiran Enterprises vs Rakesh Kumar,Motor Vehicle Accident,,233,33,Other,Sick,Yes,Urban,9604,High,747,
+405,Amit Patel vs Neha Gupta,Rent Dispute,Medium,268,58,Other,,No,Urban,15505,,2486,No
+406,Sita Devi vs Ram Kumar,Matrimonial Dispute,Medium,41,67,Other,Sick,No,Rural,10646,Low,4828,
+407,XYZ Pvt Ltd vs John Doe,Environmental Violation,Medium,240,54,Male,Healthy,No,Rural,38376,Low,145,Yes
+408,Global Tech Solutions vs Ramesh Singh,Rent Dispute,High,149,37,Female,,No,Rural,40295,Medium,2667,
+409,National Insurance Co. vs Rajesh Kumar,Property Dispute,Medium,43,18,Male,,Yes,Urban,30663,High,1351,Yes
+410,Sita Devi vs Ram Kumar,Rent Dispute,Medium,22,59,Male,Critical,No,Urban,23138,,2976,
+411,Rahul Sharma vs State of Maharashtra,Property Dispute,Low,175,33,Other,Healthy,Yes,Urban,46681,Low,3525,
+412,Mohan Lal vs Pooja Mehta,Theft,Medium,114,44,Female,Healthy,No,Urban,49510,High,600,No
+413,Prakash Associates vs Rani Sharma,Traffic Violation,Medium,324,47,Male,Critical,No,Urban,34817,Low,1796,
+414,ABC vs Union of India,Motor Vehicle Accident,Low,78,41,Female,,Yes,Urban,45795,High,1338,Yes
+415,ABC vs Union of India,Matrimonial Dispute,High,307,29,Female,Critical,Yes,Rural,43080,High,2649,
+416,The People vs Mohan Joshi,Consumer Protection,Low,288,44,Other,Sick,No,Urban,16867,High,2913,Yes
+417,XYZ Pvt Ltd vs John Doe,Traffic Violation,,212,55,Female,Sick,Yes,Rural,25774,Medium,2572,No
+418,National Insurance Co. vs Rajesh Kumar,Contract Dispute,High,116,61,Male,Healthy,No,Rural,26279,Low,861,Yes
+419,Global Tech Solutions vs Ramesh Singh,Traffic Violation,Low,18,38,Male,Critical,No,Rural,29954,High,486,No
+420,XYZ Pvt Ltd vs John Doe,Environmental Violation,,324,65,Male,Critical,Yes,Urban,21217,Low,2739,No
+421,Rahul Sharma vs State of Maharashtra,Theft,Medium,289,26,Other,Critical,Yes,Rural,15862,Low,1805,
+422,The People vs Mohan Joshi,Rent Dispute,Low,191,49,Male,Sick,No,Rural,47948,,304,
+423,Kiran Enterprises vs Rakesh Kumar,Motor Vehicle Accident,High,267,62,Female,Sick,Yes,Urban,1660,,888,
+424,The People vs Mohan Joshi,Traffic Violation,,49,54,Female,Healthy,No,Urban,7518,Medium,2169,
+425,Sunrise Enterprises vs State of Delhi,Traffic Violation,Medium,76,54,Female,Critical,No,Rural,5184,,3038,Yes
+426,ABC vs Union of India,Bank Check Bounce,Medium,278,68,Male,Sick,No,Urban,27761,,3697,No
+427,Sunrise Enterprises vs State of Delhi,Motor Vehicle Accident,Medium,171,50,Male,,No,Rural,10649,Medium,4364,No
+428,XYZ Pvt Ltd vs John Doe,Theft,,319,20,Male,,Yes,Urban,36407,High,2655,Yes
+429,National Insurance Co. vs Rajesh Kumar,Contract Dispute,Medium,168,58,Female,Critical,Yes,Urban,26783,High,4127,Yes
+430,Sunrise Enterprises vs State of Delhi,Rent Dispute,,283,50,Male,,Yes,Rural,29579,Medium,4419,Yes
+431,Rahul Sharma vs State of Maharashtra,Bank Check Bounce,,284,64,Female,,Yes,Rural,17834,Low,4054,Yes
+432,Global Tech Solutions vs Ramesh Singh,Consumer Protection,High,336,41,Female,Critical,Yes,Urban,34820,,1459,
+433,Kiran Enterprises vs Rakesh Kumar,Theft,Low,242,56,Other,Sick,Yes,Rural,48366,,2482,
+434,National Insurance Co. vs Rajesh Kumar,Theft,High,120,69,Male,,Yes,Rural,10798,High,2352,No
+435,Kiran Enterprises vs Rakesh Kumar,Motor Vehicle Accident,Low,49,19,Male,Sick,Yes,Urban,37084,High,4385,
+436,XYZ Pvt Ltd vs John Doe,Traffic Violation,High,13,57,Female,Healthy,Yes,Rural,30299,,745,
+437,XYZ Pvt Ltd vs John Doe,Environmental Violation,Medium,136,41,Female,Healthy,Yes,Urban,20817,Medium,2159,Yes
+438,National Insurance Co. vs Rajesh Kumar,Matrimonial Dispute,,338,55,Other,Sick,No,Urban,29604,Low,2433,
+439,Prakash Associates vs Rani Sharma,Property Dispute,High,48,46,Male,Healthy,No,Urban,7146,High,208,No
+440,Amit Patel vs Neha Gupta,Matrimonial Dispute,Low,343,28,Other,Critical,No,Rural,4708,,2692,No
+441,National Insurance Co. vs Rajesh Kumar,Theft,High,348,30,Female,Sick,Yes,Urban,7395,Low,1,
+442,National Insurance Co. vs Rajesh Kumar,Motor Vehicle Accident,High,281,29,Male,Critical,Yes,Urban,28529,,1772,
+443,Sunrise Enterprises vs State of Delhi,Rent Dispute,High,74,49,Female,Healthy,No,Rural,31830,,1700,Yes
+444,Mohan Lal vs Pooja Mehta,Theft,Low,123,56,Female,Sick,Yes,Rural,4261,,2167,No
+445,Prakash Associates vs Rani Sharma,Matrimonial Dispute,Low,100,54,Male,Healthy,No,Urban,24939,,4815,Yes
+446,Amit Patel vs Neha Gupta,Property Dispute,Low,166,21,Male,,No,Urban,27289,,2011,
+447,National Insurance Co. vs Rajesh Kumar,Property Dispute,,95,52,Other,Critical,Yes,Urban,11860,High,193,
+448,Global Tech Solutions vs Ramesh Singh,Motor Vehicle Accident,Low,142,18,Other,,Yes,Rural,22601,High,1210,
+449,XYZ Pvt Ltd vs John Doe,Contract Dispute,Low,280,45,Male,Healthy,Yes,Rural,9830,Medium,1652,
+450,Prakash Associates vs Rani Sharma,Rent Dispute,Medium,88,31,Male,Sick,Yes,Rural,46711,Low,4331,Yes
+451,XYZ Pvt Ltd vs John Doe,Theft,,178,24,Female,Sick,Yes,Urban,45719,,1258,Yes
+452,Mohan Lal vs Pooja Mehta,Consumer Protection,Low,273,46,Female,,Yes,Urban,18716,Low,3641,
+453,Mohan Lal vs Pooja Mehta,Motor Vehicle Accident,Medium,356,28,Male,,No,Rural,40207,Medium,2617,No
+454,ABC vs Union of India,Environmental Violation,Medium,38,50,Female,Critical,Yes,Rural,4544,Low,2915,
+455,Sunrise Enterprises vs State of Delhi,Motor Vehicle Accident,Medium,257,23,Female,Healthy,No,Rural,44180,Low,4545,Yes
+456,ABC vs Union of India,Consumer Protection,Medium,118,66,Male,,Yes,Urban,9438,Low,4309,
+457,ABC vs Union of India,Contract Dispute,,305,62,Female,Sick,No,Urban,28686,High,4990,Yes
+458,XYZ Pvt Ltd vs John Doe,Traffic Violation,Medium,362,22,Other,Sick,No,Rural,46996,Low,1528,
+459,Global Tech Solutions vs Ramesh Singh,Rent Dispute,Low,142,22,Male,Sick,Yes,Urban,45943,Medium,1623,Yes
+460,Sita Devi vs Ram Kumar,Consumer Protection,High,91,43,Female,Critical,Yes,Rural,39864,Medium,4015,Yes
+461,Amit Patel vs Neha Gupta,Environmental Violation,Medium,304,34,Male,Critical,Yes,Urban,2273,,3406,Yes
+462,Mohan Lal vs Pooja Mehta,Consumer Protection,High,95,50,Male,,No,Rural,18293,,978,Yes
+463,National Insurance Co. vs Rajesh Kumar,Bank Check Bounce,Low,212,55,Female,Critical,Yes,Rural,39271,Low,2922,
+464,Sunrise Enterprises vs State of Delhi,Traffic Violation,Medium,304,26,Female,Sick,No,Urban,21891,,4931,
+465,Prakash Associates vs Rani Sharma,Traffic Violation,High,361,35,Male,Critical,Yes,Urban,36074,Low,3545,Yes
+466,Sita Devi vs Ram Kumar,Motor Vehicle Accident,High,276,55,Other,Healthy,Yes,Urban,26734,,273,No
+467,Rahul Sharma vs State of Maharashtra,Bank Check Bounce,Low,149,58,Male,Sick,Yes,Urban,33298,High,0,Yes
+468,Sunrise Enterprises vs State of Delhi,Consumer Protection,Medium,211,61,Male,Healthy,Yes,Urban,46063,Low,649,
+469,XYZ Pvt Ltd vs John Doe,Contract Dispute,High,115,46,Male,Sick,No,Rural,27525,Low,1226,Yes
+470,Rahul Sharma vs State of Maharashtra,Rent Dispute,,165,30,Other,Healthy,Yes,Urban,11788,Low,2372,No
+471,National Insurance Co. vs Rajesh Kumar,Environmental Violation,Medium,238,24,Male,Critical,Yes,Urban,26598,,2857,Yes
+472,Sita Devi vs Ram Kumar,Rent Dispute,High,189,30,Male,Sick,No,Rural,5996,,2101,Yes
+473,Kiran Enterprises vs Rakesh Kumar,Motor Vehicle Accident,Medium,174,44,Female,Healthy,Yes,Urban,4819,High,2421,No
+474,XYZ Pvt Ltd vs John Doe,Property Dispute,Low,88,22,Other,,No,Rural,4241,Low,1305,
+475,Mohan Lal vs Pooja Mehta,Theft,Low,177,40,Female,Critical,Yes,Urban,32692,,2899,Yes
+476,XYZ Pvt Ltd vs John Doe,Consumer Protection,Medium,260,69,Other,Healthy,Yes,Urban,33912,Low,3172,
+477,Mohan Lal vs Pooja Mehta,Matrimonial Dispute,Medium,60,69,Female,Healthy,No,Urban,46682,,4999,Yes
+478,Sita Devi vs Ram Kumar,Motor Vehicle Accident,Medium,318,32,Female,,No,Urban,28567,Medium,4188,
+479,Prakash Associates vs Rani Sharma,Matrimonial Dispute,Medium,221,38,Other,Sick,Yes,Rural,49655,Low,4890,No
+480,Sunrise Enterprises vs State of Delhi,Property Dispute,,34,66,Female,Healthy,No,Rural,49736,Low,74,
+481,ABC vs Union of India,Motor Vehicle Accident,Low,130,59,Male,Sick,Yes,Rural,19391,Medium,3763,No
+482,XYZ Pvt Ltd vs John Doe,Bank Check Bounce,Low,97,59,Female,Critical,Yes,Urban,35797,,1327,No
+483,Sita Devi vs Ram Kumar,Contract Dispute,Medium,41,23,Other,Healthy,Yes,Urban,10984,,808,No
+484,Rahul Sharma vs State of Maharashtra,Consumer Protection,Medium,254,41,Male,Sick,No,Rural,9789,Low,1348,No
+485,ABC vs Union of India,Consumer Protection,High,48,35,Female,,No,Urban,34199,Low,183,
+486,Kiran Enterprises vs Rakesh Kumar,Theft,,150,44,Female,Healthy,Yes,Rural,46296,,4203,
+487,XYZ Pvt Ltd vs John Doe,Motor Vehicle Accident,Low,276,22,Other,Critical,No,Rural,18480,Low,563,No
+488,Mohan Lal vs Pooja Mehta,Matrimonial Dispute,Medium,59,35,Male,Healthy,Yes,Rural,20386,High,4517,Yes
+489,XYZ Pvt Ltd vs John Doe,Traffic Violation,High,29,64,Other,Sick,Yes,Urban,41412,Low,3897,No
+490,Sunrise Enterprises vs State of Delhi,Bank Check Bounce,Low,45,40,Female,Critical,No,Urban,16699,High,662,No
+491,Amit Patel vs Neha Gupta,Matrimonial Dispute,Low,359,67,Female,Sick,No,Urban,40410,Low,3199,Yes
+492,Prakash Associates vs Rani Sharma,Property Dispute,,11,52,Female,,No,Rural,17229,High,161,Yes
+493,ABC vs Union of India,Consumer Protection,Low,74,33,Female,Critical,Yes,Urban,41441,High,1467,
+494,Rahul Sharma vs State of Maharashtra,Motor Vehicle Accident,Low,84,30,Other,Critical,No,Urban,38760,Low,2671,Yes
+495,XYZ Pvt Ltd vs John Doe,Property Dispute,,174,40,Female,Sick,No,Urban,37286,,3239,No
+496,ABC vs Union of India,Motor Vehicle Accident,High,162,43,Other,Critical,No,Rural,7547,Medium,290,Yes
+497,Global Tech Solutions vs Ramesh Singh,Theft,Medium,364,60,Male,Healthy,No,Rural,48787,Low,3000,
+498,Prakash Associates vs Rani Sharma,Consumer Protection,Medium,143,67,Other,Healthy,Yes,Urban,29991,,4155,
+499,Kiran Enterprises vs Rakesh Kumar,Theft,,221,59,Male,Sick,Yes,Rural,28690,,3266,Yes
+500,Sita Devi vs Ram Kumar,Contract Dispute,Medium,63,30,Male,Healthy,Yes,Rural,12173,Low,4823,
+501,Sita Devi vs Ram Kumar,Contract Dispute,,147,36,Female,Healthy,Yes,Urban,35919,Medium,4857,Yes
+502,Amit Patel vs Neha Gupta,Rent Dispute,High,17,68,Other,Critical,Yes,Urban,23730,High,2770,No
+503,Kiran Enterprises vs Rakesh Kumar,Contract Dispute,Low,302,25,Male,,No,Rural,8989,Medium,3233,No
+504,Prakash Associates vs Rani Sharma,Environmental Violation,High,90,21,Female,Healthy,No,Rural,40727,High,4298,No
+505,Mohan Lal vs Pooja Mehta,Motor Vehicle Accident,Medium,132,43,Female,Critical,Yes,Urban,2291,,3458,Yes
+506,Mohan Lal vs Pooja Mehta,Property Dispute,Medium,172,49,Male,Healthy,Yes,Urban,7258,,382,No
+507,The People vs Mohan Joshi,Property Dispute,Medium,11,70,Other,Critical,Yes,Urban,14785,High,1510,No
+508,Global Tech Solutions vs Ramesh Singh,Environmental Violation,Medium,13,41,Female,,Yes,Rural,36179,Low,2314,No
+509,Mohan Lal vs Pooja Mehta,Property Dispute,Medium,273,35,Female,Critical,Yes,Urban,6493,High,1697,Yes
+510,Mohan Lal vs Pooja Mehta,Consumer Protection,Low,62,64,Male,,Yes,Rural,23150,High,3103,No
+511,Rahul Sharma vs State of Maharashtra,Theft,,315,28,Male,Critical,Yes,Rural,35099,,110,Yes
+512,Global Tech Solutions vs Ramesh Singh,Environmental Violation,Low,296,40,Female,,No,Urban,49659,Medium,4229,No
+513,Sita Devi vs Ram Kumar,Consumer Protection,Medium,344,57,Female,Sick,Yes,Rural,20030,Medium,2585,
+514,Rahul Sharma vs State of Maharashtra,Traffic Violation,High,318,19,Male,,Yes,Urban,31855,Low,3756,Yes
+515,National Insurance Co. vs Rajesh Kumar,Motor Vehicle Accident,Low,322,58,Male,,No,Urban,9140,Medium,2968,Yes
+516,XYZ Pvt Ltd vs John Doe,Consumer Protection,,146,47,Other,Critical,No,Urban,23841,,3858,
+517,National Insurance Co. vs Rajesh Kumar,Bank Check Bounce,Medium,13,62,Male,Sick,Yes,Rural,37039,High,129,
+518,XYZ Pvt Ltd vs John Doe,Property Dispute,Medium,50,49,Other,Sick,No,Urban,47049,Medium,1338,
+519,XYZ Pvt Ltd vs John Doe,Property Dispute,,33,64,Other,Sick,No,Urban,36011,High,2898,
+520,Prakash Associates vs Rani Sharma,Matrimonial Dispute,High,299,34,Other,,Yes,Urban,49345,Medium,4775,No
+521,Prakash Associates vs Rani Sharma,Consumer Protection,Medium,123,64,Other,Healthy,Yes,Urban,37730,,2606,
+522,Rahul Sharma vs State of Maharashtra,Matrimonial Dispute,High,53,37,Female,Healthy,No,Urban,16923,Medium,4797,No
+523,Sita Devi vs Ram Kumar,Bank Check Bounce,,239,21,Female,Healthy,No,Urban,14464,High,3162,
+524,The People vs Mohan Joshi,Consumer Protection,Medium,106,58,Male,Sick,Yes,Rural,3735,,2133,
+525,National Insurance Co. vs Rajesh Kumar,Theft,High,176,21,Female,,No,Urban,43459,,4686,
+526,Sunrise Enterprises vs State of Delhi,Bank Check Bounce,High,9,38,Other,Critical,Yes,Urban,16095,,2173,No
+527,Amit Patel vs Neha Gupta,Consumer Protection,Low,284,57,Male,Healthy,No,Rural,47941,,3069,Yes
+528,Mohan Lal vs Pooja Mehta,Motor Vehicle Accident,Low,64,47,Female,Critical,Yes,Urban,19018,,2973,Yes
+529,Kiran Enterprises vs Rakesh Kumar,Theft,,129,61,Other,Sick,No,Urban,45345,,4589,No
+530,Sita Devi vs Ram Kumar,Bank Check Bounce,High,204,23,Male,,Yes,Urban,28522,High,2833,No
+531,Sita Devi vs Ram Kumar,Traffic Violation,Low,84,62,Female,Critical,Yes,Rural,13366,,4785,No
+532,Sunrise Enterprises vs State of Delhi,Environmental Violation,,209,27,Male,Healthy,No,Rural,48698,Medium,4645,
+533,Sita Devi vs Ram Kumar,Matrimonial Dispute,Medium,239,18,Male,Sick,Yes,Rural,37731,Medium,3844,
+534,Kiran Enterprises vs Rakesh Kumar,Rent Dispute,Low,39,43,Other,Critical,No,Rural,34218,Medium,4164,
+535,Rahul Sharma vs State of Maharashtra,Motor Vehicle Accident,Low,276,57,Other,Healthy,Yes,Rural,16518,High,1372,No
+536,National Insurance Co. vs Rajesh Kumar,Matrimonial Dispute,Low,125,30,Other,Sick,No,Rural,21452,,2167,No
+537,Rahul Sharma vs State of Maharashtra,Theft,High,152,25,Other,,No,Rural,22347,Medium,882,No
+538,Prakash Associates vs Rani Sharma,Environmental Violation,,91,36,Other,Sick,No,Urban,40037,,3093,No
+539,Kiran Enterprises vs Rakesh Kumar,Property Dispute,Low,170,18,Other,Healthy,No,Urban,39756,,4481,Yes
+540,Prakash Associates vs Rani Sharma,Property Dispute,Medium,346,54,Male,,No,Urban,1033,,1389,Yes
+541,National Insurance Co. vs Rajesh Kumar,Matrimonial Dispute,,234,22,Male,,Yes,Rural,14607,High,4246,
+542,ABC vs Union of India,Matrimonial Dispute,Medium,77,65,Female,Critical,Yes,Urban,1725,,340,No
+543,Sita Devi vs Ram Kumar,Environmental Violation,,129,20,Other,Healthy,No,Rural,44066,Low,4271,No
+544,Prakash Associates vs Rani Sharma,Theft,,258,21,Other,Critical,No,Rural,13340,Low,1883,Yes
+545,Mohan Lal vs Pooja Mehta,Bank Check Bounce,,336,33,Female,Sick,Yes,Rural,7355,Medium,1691,
+546,National Insurance Co. vs Rajesh Kumar,Motor Vehicle Accident,,72,28,Other,Sick,No,Urban,18657,Low,1715,
+547,Global Tech Solutions vs Ramesh Singh,Consumer Protection,Medium,229,22,Male,Healthy,No,Rural,34447,,4154,Yes
+548,Amit Patel vs Neha Gupta,Bank Check Bounce,Low,303,21,Male,Critical,No,Rural,25377,Medium,988,Yes
+549,Sita Devi vs Ram Kumar,Property Dispute,,143,23,Male,Sick,No,Urban,25861,,3607,Yes
+550,The People vs Mohan Joshi,Theft,Low,296,50,Female,Healthy,Yes,Urban,45709,,1482,Yes
+551,XYZ Pvt Ltd vs John Doe,Rent Dispute,Medium,136,44,Female,Sick,No,Rural,5877,Low,360,
+552,Kiran Enterprises vs Rakesh Kumar,Rent Dispute,Medium,132,44,Female,Healthy,Yes,Rural,19788,Low,3699,Yes
+553,ABC vs Union of India,Matrimonial Dispute,Medium,321,40,Male,Critical,No,Urban,16934,Low,1854,No
+554,Prakash Associates vs Rani Sharma,Bank Check Bounce,High,40,48,Other,Sick,Yes,Urban,35202,Low,4171,Yes
+555,National Insurance Co. vs Rajesh Kumar,Property Dispute,Medium,181,19,Male,Sick,Yes,Rural,7461,Medium,2390,Yes
+556,ABC vs Union of India,Property Dispute,Medium,210,64,Other,Healthy,No,Rural,46079,Low,1317,No
+557,Mohan Lal vs Pooja Mehta,Traffic Violation,Low,18,67,Female,,No,Rural,16584,,107,
+558,XYZ Pvt Ltd vs John Doe,Theft,High,22,64,Male,Sick,Yes,Rural,37968,Low,1527,
+559,ABC vs Union of India,Matrimonial Dispute,Medium,297,20,Other,Sick,Yes,Urban,38844,High,301,
+560,Global Tech Solutions vs Ramesh Singh,Matrimonial Dispute,High,128,27,Male,Healthy,No,Urban,6791,Medium,3163,Yes
+561,Sunrise Enterprises vs State of Delhi,Environmental Violation,,342,53,Male,Sick,Yes,Urban,31346,Medium,507,No
+562,ABC vs Union of India,Contract Dispute,High,193,62,Other,Critical,No,Urban,42833,Low,909,Yes
+563,The People vs Mohan Joshi,Environmental Violation,Low,180,59,Female,Healthy,No,Rural,9831,High,985,No
+564,Kiran Enterprises vs Rakesh Kumar,Rent Dispute,High,265,26,Male,Critical,Yes,Urban,49967,Low,270,No
+565,Rahul Sharma vs State of Maharashtra,Contract Dispute,,68,40,Male,Sick,No,Urban,38172,,4771,
+566,National Insurance Co. vs Rajesh Kumar,Theft,,327,47,Male,Critical,Yes,Urban,39464,Medium,1337,No
+567,Amit Patel vs Neha Gupta,Rent Dispute,Medium,283,61,Other,Sick,No,Urban,17915,High,1909,No
+568,Sunrise Enterprises vs State of Delhi,Consumer Protection,Low,347,68,Female,,Yes,Rural,31197,Medium,1846,Yes
+569,Sita Devi vs Ram Kumar,Motor Vehicle Accident,High,268,49,Other,Critical,Yes,Rural,24905,,3533,No
+570,Sunrise Enterprises vs State of Delhi,Bank Check Bounce,Medium,21,53,Female,Sick,No,Rural,46299,High,4963,Yes
+571,Global Tech Solutions vs Ramesh Singh,Matrimonial Dispute,Medium,306,23,Female,Healthy,Yes,Rural,48443,Medium,2279,No
+572,The People vs Mohan Joshi,Property Dispute,Low,226,57,Male,Sick,No,Urban,12195,,2295,No
+573,Sunrise Enterprises vs State of Delhi,Matrimonial Dispute,Low,162,68,Female,Critical,No,Urban,42661,High,1412,Yes
+574,Sita Devi vs Ram Kumar,Bank Check Bounce,Low,160,33,Female,,Yes,Rural,3573,Low,2408,
+575,Sita Devi vs Ram Kumar,Rent Dispute,High,138,46,Female,Sick,Yes,Rural,17135,,4999,
+576,Sita Devi vs Ram Kumar,Traffic Violation,Low,303,26,Female,Sick,Yes,Rural,41331,High,1202,Yes
+577,Amit Patel vs Neha Gupta,Consumer Protection,,354,61,Female,Healthy,No,Urban,1070,Low,1699,No
+578,Sunrise Enterprises vs State of Delhi,Bank Check Bounce,Medium,116,32,Other,Critical,No,Urban,36844,,3734,Yes
+579,Global Tech Solutions vs Ramesh Singh,Bank Check Bounce,Low,283,66,Male,Healthy,No,Urban,7310,Low,3951,
+580,Global Tech Solutions vs Ramesh Singh,Property Dispute,High,326,19,Other,,Yes,Urban,32379,Medium,4299,No
+581,National Insurance Co. vs Rajesh Kumar,Theft,High,291,40,Female,Sick,Yes,Urban,19886,Medium,783,No
+582,Rahul Sharma vs State of Maharashtra,Traffic Violation,,8,18,Other,,Yes,Rural,6960,Medium,3303,Yes
+583,ABC vs Union of India,Rent Dispute,Medium,316,70,Female,Sick,No,Rural,16224,High,4370,No
+584,Prakash Associates vs Rani Sharma,Motor Vehicle Accident,Medium,338,69,Other,Sick,No,Urban,12285,High,2422,Yes
+585,Kiran Enterprises vs Rakesh Kumar,Matrimonial Dispute,High,127,52,Other,,No,Urban,29980,Medium,105,Yes
+586,The People vs Mohan Joshi,Matrimonial Dispute,Medium,228,27,Female,Sick,No,Rural,18472,Medium,1922,No
+587,Amit Patel vs Neha Gupta,Traffic Violation,High,105,55,Other,Sick,Yes,Urban,14690,High,3560,No
+588,Kiran Enterprises vs Rakesh Kumar,Property Dispute,Low,32,50,Male,Sick,No,Urban,26355,,1573,No
+589,National Insurance Co. vs Rajesh Kumar,Environmental Violation,Medium,123,36,Female,Critical,No,Urban,24569,High,4871,No
+590,Global Tech Solutions vs Ramesh Singh,Environmental Violation,Low,272,69,Female,Healthy,Yes,Urban,43069,High,1044,No
+591,Sunrise Enterprises vs State of Delhi,Rent Dispute,Low,247,67,Other,Critical,Yes,Urban,14614,High,4068,No
+592,Rahul Sharma vs State of Maharashtra,Motor Vehicle Accident,,269,48,Female,,No,Rural,16795,Low,3907,Yes
+593,Kiran Enterprises vs Rakesh Kumar,Property Dispute,Low,251,53,Other,,Yes,Urban,49736,Low,2623,Yes
+594,ABC vs Union of India,Motor Vehicle Accident,Low,82,23,Female,,Yes,Urban,43700,Medium,4162,No
+595,Rahul Sharma vs State of Maharashtra,Rent Dispute,High,206,18,Other,Healthy,Yes,Rural,29248,High,3120,No
+596,Rahul Sharma vs State of Maharashtra,Bank Check Bounce,Medium,176,48,Female,,Yes,Rural,17666,Low,4258,Yes
+597,Sunrise Enterprises vs State of Delhi,Bank Check Bounce,Medium,57,55,Male,Sick,Yes,Rural,34982,,1867,Yes
+598,XYZ Pvt Ltd vs John Doe,Environmental Violation,Low,300,69,Female,Healthy,No,Rural,2139,Low,1682,Yes
+599,ABC vs Union of India,Motor Vehicle Accident,Medium,21,26,Other,Healthy,No,Rural,11760,Medium,3696,
+600,Prakash Associates vs Rani Sharma,Property Dispute,Medium,210,25,Female,,Yes,Rural,11195,,1634,No
+601,Prakash Associates vs Rani Sharma,Consumer Protection,Low,43,21,Female,Critical,Yes,Rural,39451,,2825,
+602,Amit Patel vs Neha Gupta,Traffic Violation,Medium,165,52,Female,Sick,No,Urban,12257,High,2814,Yes
+603,The People vs Mohan Joshi,Environmental Violation,,306,67,Male,Critical,Yes,Urban,8698,Medium,1633,Yes
+604,Kiran Enterprises vs Rakesh Kumar,Rent Dispute,Low,312,63,Female,Sick,Yes,Urban,1418,Medium,1058,Yes
+605,ABC vs Union of India,Environmental Violation,Low,345,58,Female,Sick,Yes,Urban,27957,High,1937,Yes
+606,ABC vs Union of India,Matrimonial Dispute,,196,38,Female,Healthy,Yes,Rural,20439,Medium,3269,
+607,Sunrise Enterprises vs State of Delhi,Rent Dispute,Medium,135,54,Female,Sick,Yes,Rural,19312,High,2801,Yes
+608,Sita Devi vs Ram Kumar,Consumer Protection,Medium,216,34,Female,,Yes,Urban,43688,High,718,Yes
+609,Sunrise Enterprises vs State of Delhi,Environmental Violation,,236,27,Female,Healthy,No,Rural,39657,Low,4616,Yes
+610,Global Tech Solutions vs Ramesh Singh,Bank Check Bounce,Low,328,59,Female,Healthy,Yes,Rural,44429,,3480,Yes
+611,Amit Patel vs Neha Gupta,Theft,,207,32,Other,Healthy,No,Urban,18667,,4136,No
+612,Prakash Associates vs Rani Sharma,Theft,,211,18,Female,Sick,No,Rural,24852,Medium,1572,
+613,Sita Devi vs Ram Kumar,Consumer Protection,High,53,33,Other,Sick,Yes,Rural,47294,Low,2126,
+614,Kiran Enterprises vs Rakesh Kumar,Theft,Medium,324,43,Male,Healthy,Yes,Urban,19397,High,2098,
+615,XYZ Pvt Ltd vs John Doe,Theft,Medium,164,70,Female,Sick,No,Rural,44589,High,3242,
+616,Kiran Enterprises vs Rakesh Kumar,Traffic Violation,Low,149,64,Female,Sick,No,Rural,41849,Low,129,
+617,Kiran Enterprises vs Rakesh Kumar,Matrimonial Dispute,,350,26,Female,Sick,No,Urban,4733,Low,1397,Yes
+618,Sita Devi vs Ram Kumar,Motor Vehicle Accident,High,139,28,Other,Healthy,Yes,Urban,11973,Medium,3930,No
+619,Sunrise Enterprises vs State of Delhi,Matrimonial Dispute,Medium,200,20,Other,Healthy,No,Rural,26569,Medium,1678,No
+620,Kiran Enterprises vs Rakesh Kumar,Consumer Protection,High,109,36,Male,,Yes,Rural,29927,,2485,Yes
+621,National Insurance Co. vs Rajesh Kumar,Motor Vehicle Accident,Medium,223,65,Other,Sick,Yes,Rural,13271,Low,4611,Yes
+622,Sita Devi vs Ram Kumar,Bank Check Bounce,Medium,286,36,Female,Critical,No,Rural,5563,High,1102,
+623,ABC vs Union of India,Environmental Violation,,99,38,Other,Critical,No,Urban,45355,,3301,Yes
+624,Sita Devi vs Ram Kumar,Rent Dispute,Low,232,18,Female,Sick,Yes,Urban,29277,Low,4448,
+625,XYZ Pvt Ltd vs John Doe,Property Dispute,High,76,48,Other,Healthy,No,Urban,32433,High,2901,
+626,Sita Devi vs Ram Kumar,Theft,Low,47,22,Other,,No,Rural,4523,Low,2711,Yes
+627,Global Tech Solutions vs Ramesh Singh,Rent Dispute,Low,18,63,Other,Sick,Yes,Urban,15078,High,1792,
+628,Mohan Lal vs Pooja Mehta,Matrimonial Dispute,Low,111,42,Female,,No,Urban,21076,Medium,2646,Yes
+629,Sunrise Enterprises vs State of Delhi,Rent Dispute,Medium,352,47,Other,,No,Rural,31747,High,4019,
+630,National Insurance Co. vs Rajesh Kumar,Bank Check Bounce,High,74,23,Female,Sick,Yes,Urban,35859,Medium,2049,No
+631,Mohan Lal vs Pooja Mehta,Traffic Violation,,211,20,Male,Critical,Yes,Rural,28109,High,4856,No
+632,Amit Patel vs Neha Gupta,Property Dispute,Low,180,39,Female,Healthy,Yes,Urban,43613,Medium,4205,
+633,The People vs Mohan Joshi,Motor Vehicle Accident,High,344,44,Female,,Yes,Rural,2373,,2524,Yes
+634,Prakash Associates vs Rani Sharma,Bank Check Bounce,High,178,66,Male,Critical,Yes,Rural,19030,Low,1493,No
+635,Mohan Lal vs Pooja Mehta,Theft,Low,68,37,Male,Healthy,No,Urban,47126,Medium,488,
+636,Kiran Enterprises vs Rakesh Kumar,Theft,High,65,56,Other,Sick,Yes,Rural,47514,,4759,
+637,Global Tech Solutions vs Ramesh Singh,Property Dispute,High,339,60,Female,Healthy,Yes,Urban,39788,Medium,2911,No
+638,Prakash Associates vs Rani Sharma,Motor Vehicle Accident,,26,47,Female,Healthy,No,Rural,3166,High,187,
+639,Amit Patel vs Neha Gupta,Property Dispute,Medium,205,48,Female,Healthy,Yes,Rural,30685,High,3952,Yes
+640,Sita Devi vs Ram Kumar,Motor Vehicle Accident,Low,221,65,Female,Critical,Yes,Rural,38787,,2905,Yes
+641,National Insurance Co. vs Rajesh Kumar,Rent Dispute,Low,12,25,Other,Healthy,Yes,Rural,44733,,3541,
+642,XYZ Pvt Ltd vs John Doe,Environmental Violation,,254,45,Male,Critical,Yes,Urban,23492,,3126,
+643,Sita Devi vs Ram Kumar,Environmental Violation,Low,342,28,Other,,Yes,Rural,11454,Medium,952,No
+644,Prakash Associates vs Rani Sharma,Theft,Low,5,56,Male,Healthy,Yes,Urban,44007,High,2148,Yes
+645,Kiran Enterprises vs Rakesh Kumar,Contract Dispute,,130,21,Other,Sick,No,Urban,13806,,2687,Yes
+646,ABC vs Union of India,Matrimonial Dispute,,355,55,Other,Critical,No,Urban,33943,High,4537,No
+647,Sunrise Enterprises vs State of Delhi,Contract Dispute,Low,217,45,Female,,Yes,Urban,16560,High,2195,No
+648,Amit Patel vs Neha Gupta,Motor Vehicle Accident,,247,39,Female,,Yes,Urban,44608,Low,3099,No
+649,XYZ Pvt Ltd vs John Doe,Bank Check Bounce,,236,54,Male,Sick,Yes,Rural,34264,,581,No
+650,Sunrise Enterprises vs State of Delhi,Matrimonial Dispute,Medium,357,64,Female,Healthy,No,Rural,40876,,829,
+651,ABC vs Union of India,Property Dispute,High,162,49,Male,Critical,No,Urban,3498,Low,4521,No
+652,ABC vs Union of India,Traffic Violation,Low,131,53,Female,Critical,Yes,Rural,29175,Medium,296,No
+653,National Insurance Co. vs Rajesh Kumar,Motor Vehicle Accident,,348,48,Other,Critical,No,Rural,13768,Low,2160,No
+654,Amit Patel vs Neha Gupta,Rent Dispute,High,68,47,Other,Sick,No,Urban,38674,High,397,
+655,The People vs Mohan Joshi,Motor Vehicle Accident,High,183,35,Female,Critical,Yes,Urban,14015,Low,789,Yes
+656,Prakash Associates vs Rani Sharma,Consumer Protection,,145,39,Other,Critical,No,Rural,48048,Low,3855,Yes
+657,Amit Patel vs Neha Gupta,Traffic Violation,,137,36,Other,Sick,Yes,Rural,25183,Medium,2664,Yes
+658,Amit Patel vs Neha Gupta,Matrimonial Dispute,,38,43,Female,Healthy,Yes,Urban,49987,Medium,1823,Yes
+659,Global Tech Solutions vs Ramesh Singh,Theft,High,65,45,Male,Sick,No,Urban,49851,Medium,4106,No
+660,Mohan Lal vs Pooja Mehta,Contract Dispute,High,29,66,Male,Healthy,No,Rural,17355,Low,1878,
+661,Amit Patel vs Neha Gupta,Traffic Violation,High,48,19,Female,Critical,No,Rural,14303,Low,897,No
+662,Global Tech Solutions vs Ramesh Singh,Property Dispute,Medium,264,67,Other,Sick,No,Urban,28358,Medium,616,Yes
+663,ABC vs Union of India,Consumer Protection,Low,230,70,Other,Healthy,Yes,Rural,1753,High,731,Yes
+664,Prakash Associates vs Rani Sharma,Motor Vehicle Accident,High,192,37,Other,,Yes,Urban,24868,High,4941,
+665,Sita Devi vs Ram Kumar,Consumer Protection,,345,54,Female,Critical,Yes,Urban,9787,Low,4292,
+666,Sunrise Enterprises vs State of Delhi,Property Dispute,,62,55,Other,Healthy,Yes,Rural,29313,Low,784,Yes
+667,Global Tech Solutions vs Ramesh Singh,Property Dispute,Low,54,30,Other,Critical,Yes,Urban,41490,High,4943,Yes
+668,The People vs Mohan Joshi,Consumer Protection,Low,131,53,Other,Healthy,Yes,Rural,7380,High,3923,
+669,Kiran Enterprises vs Rakesh Kumar,Property Dispute,,171,28,Female,,Yes,Rural,43564,Low,3810,No
+670,ABC vs Union of India,Bank Check Bounce,,151,20,Other,Sick,No,Rural,27724,,2045,
+671,Global Tech Solutions vs Ramesh Singh,Property Dispute,Medium,184,48,Female,Critical,No,Rural,32148,Low,3175,Yes
+672,Mohan Lal vs Pooja Mehta,Matrimonial Dispute,High,241,30,Female,Critical,No,Urban,20774,Low,4800,Yes
+673,The People vs Mohan Joshi,Matrimonial Dispute,,104,68,Female,Sick,No,Rural,49987,Medium,992,No
+674,Kiran Enterprises vs Rakesh Kumar,Motor Vehicle Accident,High,182,63,Male,,Yes,Rural,24554,Low,3190,
+675,Rahul Sharma vs State of Maharashtra,Traffic Violation,Medium,63,56,Other,Healthy,No,Rural,48136,,2723,
+676,The People vs Mohan Joshi,Consumer Protection,Low,269,30,Male,Critical,Yes,Urban,35158,,4541,
+677,National Insurance Co. vs Rajesh Kumar,Traffic Violation,Medium,21,57,Female,Sick,Yes,Urban,31605,Medium,2619,No
+678,Sita Devi vs Ram Kumar,Environmental Violation,Medium,73,63,Other,,Yes,Urban,16858,High,2188,
+679,XYZ Pvt Ltd vs John Doe,Environmental Violation,Low,222,34,Male,,No,Rural,32101,Medium,3857,Yes
+680,ABC vs Union of India,Matrimonial Dispute,High,88,20,Female,Healthy,No,Urban,28506,Medium,242,No
+681,ABC vs Union of India,Contract Dispute,High,131,36,Other,,Yes,Urban,43544,Medium,4717,
+682,Amit Patel vs Neha Gupta,Rent Dispute,High,170,42,Other,Sick,No,Urban,20263,,246,No
+683,Amit Patel vs Neha Gupta,Property Dispute,Medium,51,32,Other,,Yes,Urban,16697,,400,No
+684,Global Tech Solutions vs Ramesh Singh,Theft,Medium,265,65,Female,Healthy,No,Urban,7018,High,2462,Yes
+685,Sita Devi vs Ram Kumar,Contract Dispute,Low,276,48,Other,Critical,No,Rural,46326,Medium,2723,Yes
+686,XYZ Pvt Ltd vs John Doe,Matrimonial Dispute,High,200,31,Other,Healthy,No,Rural,36084,,3294,No
+687,Sita Devi vs Ram Kumar,Contract Dispute,Low,3,53,Other,Sick,Yes,Rural,35429,High,3494,No
+688,ABC vs Union of India,Matrimonial Dispute,Medium,209,44,Female,Healthy,No,Rural,33169,Low,3020,No
+689,Sunrise Enterprises vs State of Delhi,Traffic Violation,Low,275,33,Other,Sick,No,Rural,46560,Medium,2908,No
+690,Sunrise Enterprises vs State of Delhi,Property Dispute,Low,333,23,Female,Healthy,No,Rural,46699,High,777,No
+691,Sunrise Enterprises vs State of Delhi,Matrimonial Dispute,High,248,31,Female,Sick,No,Urban,27681,Low,2617,
+692,XYZ Pvt Ltd vs John Doe,Consumer Protection,Medium,254,18,Other,Healthy,No,Rural,14713,High,4978,No
+693,Rahul Sharma vs State of Maharashtra,Traffic Violation,High,215,20,Male,Sick,Yes,Urban,47470,High,3512,
+694,Prakash Associates vs Rani Sharma,Theft,High,348,67,Female,Healthy,No,Rural,19976,High,1930,Yes
+695,Global Tech Solutions vs Ramesh Singh,Environmental Violation,High,64,69,Other,Critical,Yes,Urban,41321,,1941,No
+696,The People vs Mohan Joshi,Property Dispute,Low,285,22,Female,Healthy,No,Rural,11784,,3023,Yes
+697,Amit Patel vs Neha Gupta,Theft,Low,227,69,Other,Sick,Yes,Urban,46546,High,309,
+698,XYZ Pvt Ltd vs John Doe,Contract Dispute,,16,48,Female,Critical,No,Urban,12612,Low,4293,No
+699,Prakash Associates vs Rani Sharma,Consumer Protection,High,315,33,Male,,No,Urban,12993,Low,3218,No
+700,Kiran Enterprises vs Rakesh Kumar,Consumer Protection,Medium,320,19,Other,,Yes,Urban,14192,Medium,2656,
+701,Global Tech Solutions vs Ramesh Singh,Matrimonial Dispute,,15,23,Male,Healthy,No,Urban,44340,Medium,1747,
+702,National Insurance Co. vs Rajesh Kumar,Environmental Violation,High,175,44,Male,Sick,Yes,Urban,30373,Medium,2346,No
+703,The People vs Mohan Joshi,Theft,,335,44,Female,,Yes,Urban,6370,High,3916,No
+704,National Insurance Co. vs Rajesh Kumar,Contract Dispute,Medium,354,62,Male,Healthy,No,Rural,41136,Medium,1977,
+705,Amit Patel vs Neha Gupta,Motor Vehicle Accident,High,97,57,Female,Sick,Yes,Urban,40699,Low,3265,Yes
+706,Global Tech Solutions vs Ramesh Singh,Property Dispute,Medium,196,62,Female,Critical,No,Urban,1096,,1211,
+707,Global Tech Solutions vs Ramesh Singh,Contract Dispute,Medium,7,54,Male,Critical,Yes,Urban,19092,Low,58,
+708,Rahul Sharma vs State of Maharashtra,Theft,Low,246,25,Male,Critical,Yes,Urban,21381,High,948,
+709,Sunrise Enterprises vs State of Delhi,Motor Vehicle Accident,High,87,59,Female,Sick,Yes,Urban,3769,Medium,1822,Yes
+710,Sunrise Enterprises vs State of Delhi,Traffic Violation,High,167,23,Male,Healthy,No,Rural,43391,Medium,2324,
+711,Sita Devi vs Ram Kumar,Contract Dispute,Low,189,51,Other,Sick,No,Rural,16513,High,982,
+712,ABC vs Union of India,Bank Check Bounce,Low,241,69,Male,Healthy,No,Rural,47128,,2508,
+713,National Insurance Co. vs Rajesh Kumar,Environmental Violation,High,120,53,Male,Critical,Yes,Urban,21141,High,4746,
+714,National Insurance Co. vs Rajesh Kumar,Traffic Violation,,172,28,Male,Critical,Yes,Rural,29313,High,1976,No
+715,Kiran Enterprises vs Rakesh Kumar,Consumer Protection,Medium,184,39,Female,Healthy,Yes,Urban,23914,Low,31,
+716,Global Tech Solutions vs Ramesh Singh,Matrimonial Dispute,Low,16,42,Female,Critical,No,Rural,7550,Low,2269,Yes
+717,ABC vs Union of India,Theft,,146,48,Male,,No,Urban,19775,High,3297,No
+718,Sunrise Enterprises vs State of Delhi,Traffic Violation,Medium,78,50,Male,Critical,No,Rural,4418,Low,3234,
+719,Global Tech Solutions vs Ramesh Singh,Property Dispute,Medium,80,44,Female,,Yes,Rural,17706,Medium,49,Yes
+720,The People vs Mohan Joshi,Environmental Violation,High,70,25,Other,,No,Rural,33105,,3794,
+721,Rahul Sharma vs State of Maharashtra,Environmental Violation,High,265,58,Female,Sick,No,Rural,49130,High,368,No
+722,Sita Devi vs Ram Kumar,Consumer Protection,High,212,46,Male,Critical,Yes,Rural,23047,,4382,
+723,Mohan Lal vs Pooja Mehta,Environmental Violation,,55,52,Other,Sick,No,Rural,5075,Medium,495,Yes
+724,Amit Patel vs Neha Gupta,Theft,Low,231,51,Female,,No,Urban,12822,High,205,Yes
+725,ABC vs Union of India,Theft,Low,97,26,Male,Critical,Yes,Urban,49389,Medium,2763,No
+726,Amit Patel vs Neha Gupta,Theft,,328,21,Male,Healthy,No,Urban,23153,Medium,3023,
+727,Rahul Sharma vs State of Maharashtra,Motor Vehicle Accident,Medium,95,44,Male,Sick,No,Rural,36557,High,2072,No
+728,Prakash Associates vs Rani Sharma,Bank Check Bounce,Medium,53,43,Male,Healthy,Yes,Rural,4503,High,952,No
+729,Mohan Lal vs Pooja Mehta,Contract Dispute,Low,71,55,Female,,Yes,Urban,35647,,4311,
+730,The People vs Mohan Joshi,Consumer Protection,Low,114,43,Male,Critical,Yes,Urban,43413,Medium,771,
+731,Sunrise Enterprises vs State of Delhi,Theft,Medium,303,66,Other,Sick,No,Rural,37516,Medium,1695,No
+732,ABC vs Union of India,Consumer Protection,Medium,97,29,Female,Healthy,Yes,Rural,32711,High,4454,Yes
+733,Prakash Associates vs Rani Sharma,Matrimonial Dispute,Low,330,41,Other,Healthy,Yes,Rural,5045,,3167,
+734,Mohan Lal vs Pooja Mehta,Traffic Violation,Low,117,20,Other,Critical,Yes,Rural,28073,High,1925,No
+735,Sita Devi vs Ram Kumar,Traffic Violation,Low,189,44,Female,Sick,No,Rural,43086,Medium,4986,No
+736,XYZ Pvt Ltd vs John Doe,Contract Dispute,Medium,84,32,Male,,Yes,Urban,13626,High,104,Yes
+737,Sita Devi vs Ram Kumar,Motor Vehicle Accident,,32,19,Male,,No,Rural,39571,Low,2221,Yes
+738,Sunrise Enterprises vs State of Delhi,Traffic Violation,,352,69,Other,,No,Rural,40665,Medium,1507,Yes
+739,Kiran Enterprises vs Rakesh Kumar,Contract Dispute,High,251,36,Other,,No,Rural,2470,Medium,1473,Yes
+740,Kiran Enterprises vs Rakesh Kumar,Motor Vehicle Accident,,135,27,Male,Healthy,No,Rural,46549,High,4266,Yes
+741,Rahul Sharma vs State of Maharashtra,Property Dispute,Medium,162,27,Female,Healthy,Yes,Urban,36030,,348,
+742,Sita Devi vs Ram Kumar,Bank Check Bounce,High,350,36,Female,Sick,Yes,Urban,13479,Low,1211,Yes
+743,Sita Devi vs Ram Kumar,Property Dispute,,364,65,Male,,No,Rural,7443,,4463,Yes
+744,ABC vs Union of India,Contract Dispute,High,252,50,Other,,Yes,Rural,30492,Low,2949,
+745,National Insurance Co. vs Rajesh Kumar,Motor Vehicle Accident,,70,34,Other,Healthy,No,Urban,29790,Medium,3508,No
+746,Global Tech Solutions vs Ramesh Singh,Environmental Violation,High,115,19,Other,Healthy,Yes,Urban,8705,Medium,2962,
+747,The People vs Mohan Joshi,Environmental Violation,Medium,283,26,Female,Healthy,No,Rural,28961,Medium,1626,No
+748,Prakash Associates vs Rani Sharma,Rent Dispute,Low,223,43,Male,Sick,Yes,Rural,38033,Medium,720,No
+749,The People vs Mohan Joshi,Matrimonial Dispute,,154,34,Male,Sick,No,Urban,19102,,1541,
+750,National Insurance Co. vs Rajesh Kumar,Theft,,199,46,Other,Healthy,Yes,Rural,27042,Low,2695,Yes
+751,Rahul Sharma vs State of Maharashtra,Theft,,314,33,Other,,Yes,Urban,36359,Medium,2690,
+752,Prakash Associates vs Rani Sharma,Bank Check Bounce,,71,45,Female,Sick,Yes,Rural,45854,,3530,
+753,Sunrise Enterprises vs State of Delhi,Property Dispute,Medium,211,18,Other,,Yes,Rural,21149,Medium,2451,No
+754,Mohan Lal vs Pooja Mehta,Bank Check Bounce,High,357,38,Other,,Yes,Rural,33660,Low,4276,Yes
+755,Rahul Sharma vs State of Maharashtra,Rent Dispute,High,41,57,Other,,Yes,Rural,41233,High,315,No
+756,Rahul Sharma vs State of Maharashtra,Property Dispute,Medium,164,19,Other,,Yes,Urban,16074,Low,3388,
+757,Sunrise Enterprises vs State of Delhi,Matrimonial Dispute,,343,66,Other,,No,Rural,47084,,562,
+758,Amit Patel vs Neha Gupta,Consumer Protection,Low,150,28,Other,Sick,Yes,Urban,19276,Low,4606,
+759,Prakash Associates vs Rani Sharma,Rent Dispute,Low,261,45,Female,Sick,No,Urban,5672,Medium,1484,
+760,Rahul Sharma vs State of Maharashtra,Theft,Low,267,34,Male,Healthy,No,Urban,14907,High,1897,Yes
+761,XYZ Pvt Ltd vs John Doe,Environmental Violation,,21,19,Other,Healthy,Yes,Rural,13330,Medium,4751,No
+762,Global Tech Solutions vs Ramesh Singh,Consumer Protection,Low,220,55,Male,,No,Urban,19306,,944,Yes
+763,ABC vs Union of India,Rent Dispute,Low,121,57,Male,,Yes,Rural,4769,High,4947,Yes
+764,ABC vs Union of India,Theft,,38,19,Male,Healthy,Yes,Rural,40195,Low,1574,
+765,National Insurance Co. vs Rajesh Kumar,Bank Check Bounce,,282,27,Female,,Yes,Rural,29185,Medium,3619,
+766,XYZ Pvt Ltd vs John Doe,Consumer Protection,Medium,146,25,Other,,No,Rural,1664,,2434,Yes
+767,Kiran Enterprises vs Rakesh Kumar,Traffic Violation,High,346,35,Other,Critical,No,Rural,34205,High,4894,
+768,Prakash Associates vs Rani Sharma,Environmental Violation,High,98,45,Male,Healthy,Yes,Rural,16118,,2955,No
+769,The People vs Mohan Joshi,Theft,Low,168,46,Female,Sick,Yes,Rural,32730,Low,2980,
+770,The People vs Mohan Joshi,Theft,High,44,70,Male,Healthy,No,Urban,9639,Low,107,Yes
+771,ABC vs Union of India,Matrimonial Dispute,Low,328,45,Male,Sick,No,Rural,39498,High,3355,
+772,Kiran Enterprises vs Rakesh Kumar,Traffic Violation,Medium,326,35,Male,Healthy,No,Urban,18696,Medium,2692,
+773,Prakash Associates vs Rani Sharma,Rent Dispute,,159,55,Other,Critical,Yes,Rural,37144,Low,1904,Yes
+774,Amit Patel vs Neha Gupta,Environmental Violation,Low,129,22,Other,,Yes,Rural,2392,,4524,No
+775,XYZ Pvt Ltd vs John Doe,Bank Check Bounce,Low,119,24,Other,Critical,Yes,Rural,38652,Medium,4307,Yes
+776,Rahul Sharma vs State of Maharashtra,Motor Vehicle Accident,Medium,325,43,Other,,Yes,Rural,9492,High,2248,No
+777,Kiran Enterprises vs Rakesh Kumar,Consumer Protection,High,129,54,Male,,Yes,Rural,1613,Low,3154,No
+778,Sunrise Enterprises vs State of Delhi,Consumer Protection,Low,269,66,Other,Critical,No,Urban,36644,,1957,Yes
+779,Prakash Associates vs Rani Sharma,Matrimonial Dispute,High,257,69,Male,Sick,Yes,Rural,18534,High,383,Yes
+780,Prakash Associates vs Rani Sharma,Environmental Violation,,188,68,Other,Sick,No,Rural,39671,Low,2076,No
+781,Sita Devi vs Ram Kumar,Motor Vehicle Accident,Medium,211,40,Male,,Yes,Urban,19142,High,2685,Yes
+782,National Insurance Co. vs Rajesh Kumar,Bank Check Bounce,,205,55,Male,Sick,No,Urban,18350,Low,4410,Yes
+783,Mohan Lal vs Pooja Mehta,Contract Dispute,High,24,46,Male,Critical,No,Urban,45143,,4922,
+784,Sita Devi vs Ram Kumar,Matrimonial Dispute,Medium,20,45,Female,Critical,Yes,Rural,26882,Medium,4879,No
+785,Rahul Sharma vs State of Maharashtra,Traffic Violation,Medium,338,61,Female,Sick,No,Urban,41326,High,1749,
+786,Rahul Sharma vs State of Maharashtra,Rent Dispute,Medium,82,18,Female,Critical,No,Rural,17247,,3166,
+787,Amit Patel vs Neha Gupta,Rent Dispute,Low,21,19,Male,Critical,Yes,Urban,47433,Low,805,Yes
+788,National Insurance Co. vs Rajesh Kumar,Contract Dispute,,44,52,Female,Healthy,No,Urban,44032,,3719,Yes
+789,Sita Devi vs Ram Kumar,Rent Dispute,Medium,279,69,Other,Critical,No,Urban,24773,Low,126,No
+790,Sunrise Enterprises vs State of Delhi,Motor Vehicle Accident,Low,210,64,Other,,Yes,Rural,31825,High,1969,
+791,Sita Devi vs Ram Kumar,Motor Vehicle Accident,Medium,310,63,Female,Healthy,Yes,Urban,4956,High,4277,
+792,National Insurance Co. vs Rajesh Kumar,Matrimonial Dispute,Low,135,20,Male,Sick,No,Rural,35739,High,4377,
+793,Prakash Associates vs Rani Sharma,Traffic Violation,Medium,53,21,Male,Sick,Yes,Rural,40210,Low,178,No
+794,Rahul Sharma vs State of Maharashtra,Environmental Violation,,306,34,Female,,Yes,Urban,47456,Medium,3695,
+795,Rahul Sharma vs State of Maharashtra,Bank Check Bounce,Medium,11,54,Female,,Yes,Rural,12620,,175,
+796,Kiran Enterprises vs Rakesh Kumar,Bank Check Bounce,Low,64,21,Other,Sick,Yes,Rural,26369,,3906,
+797,Sunrise Enterprises vs State of Delhi,Theft,Medium,9,33,Female,,No,Urban,16840,Low,1244,Yes
+798,The People vs Mohan Joshi,Rent Dispute,Medium,103,55,Male,Sick,Yes,Rural,40569,High,3273,No
+799,Amit Patel vs Neha Gupta,Environmental Violation,Low,3,66,Male,,No,Rural,36703,Medium,2445,No
+800,Prakash Associates vs Rani Sharma,Theft,Low,175,41,Male,Critical,Yes,Urban,23960,Low,2767,
+801,Sunrise Enterprises vs State of Delhi,Matrimonial Dispute,High,91,54,Other,Critical,Yes,Rural,6635,,4572,Yes
+802,Amit Patel vs Neha Gupta,Matrimonial Dispute,Low,35,42,Other,Critical,No,Urban,6842,Low,2549,No
+803,ABC vs Union of India,Rent Dispute,Low,55,56,Male,Healthy,Yes,Urban,22498,High,3672,
+804,Global Tech Solutions vs Ramesh Singh,Theft,Medium,172,41,Female,Healthy,Yes,Urban,17133,Medium,27,Yes
+805,Sunrise Enterprises vs State of Delhi,Environmental Violation,Medium,235,63,Female,Healthy,Yes,Rural,40589,Low,4290,
+806,Sunrise Enterprises vs State of Delhi,Contract Dispute,High,216,25,Male,Healthy,Yes,Urban,15866,High,4042,
+807,ABC vs Union of India,Contract Dispute,Medium,53,21,Other,Sick,Yes,Rural,10023,,2681,Yes
+808,Sunrise Enterprises vs State of Delhi,Matrimonial Dispute,,259,20,Other,Sick,No,Urban,26502,Low,2338,
+809,Kiran Enterprises vs Rakesh Kumar,Matrimonial Dispute,Low,172,21,Other,Healthy,Yes,Rural,30868,Low,3106,
+810,Global Tech Solutions vs Ramesh Singh,Rent Dispute,,146,37,Other,,Yes,Urban,45550,Medium,1454,Yes
+811,Global Tech Solutions vs Ramesh Singh,Property Dispute,Low,147,56,Female,Sick,Yes,Urban,6213,Low,3298,Yes
+812,Prakash Associates vs Rani Sharma,Environmental Violation,High,265,64,Other,Critical,Yes,Rural,1062,High,4083,
+813,Sunrise Enterprises vs State of Delhi,Consumer Protection,,141,35,Female,Healthy,Yes,Urban,5605,,3992,
+814,Prakash Associates vs Rani Sharma,Bank Check Bounce,Medium,8,33,Male,,Yes,Rural,41033,Low,4357,No
+815,Sita Devi vs Ram Kumar,Bank Check Bounce,,364,35,Male,Critical,No,Rural,9295,,4881,Yes
+816,XYZ Pvt Ltd vs John Doe,Rent Dispute,,79,32,Other,Healthy,Yes,Urban,11113,Low,4607,
+817,Amit Patel vs Neha Gupta,Motor Vehicle Accident,Medium,215,51,Male,Critical,No,Urban,27616,High,3805,No
+818,Sita Devi vs Ram Kumar,Traffic Violation,High,291,43,Female,Sick,No,Urban,18970,,1255,
+819,Sita Devi vs Ram Kumar,Bank Check Bounce,,324,64,Male,,No,Rural,19936,,1482,
+820,Sunrise Enterprises vs State of Delhi,Theft,High,75,28,Female,,Yes,Rural,46087,,4815,No
+821,The People vs Mohan Joshi,Bank Check Bounce,High,17,50,Male,Critical,No,Urban,17251,,914,No
+822,Kiran Enterprises vs Rakesh Kumar,Rent Dispute,High,62,66,Other,Sick,Yes,Rural,31831,Medium,2956,No
+823,Kiran Enterprises vs Rakesh Kumar,Matrimonial Dispute,Medium,159,28,Male,Healthy,No,Urban,5791,Low,3453,No
+824,The People vs Mohan Joshi,Traffic Violation,High,255,34,Other,Healthy,No,Rural,24496,Low,1204,No
+825,Amit Patel vs Neha Gupta,Bank Check Bounce,,143,26,Male,Sick,No,Rural,27311,Low,609,No
+826,The People vs Mohan Joshi,Theft,High,182,44,Other,Healthy,No,Rural,20745,,2631,
+827,National Insurance Co. vs Rajesh Kumar,Contract Dispute,,214,43,Male,,No,Rural,49664,High,4471,Yes
+828,Mohan Lal vs Pooja Mehta,Theft,Low,291,58,Other,Critical,No,Urban,28370,Medium,2471,Yes
+829,Sunrise Enterprises vs State of Delhi,Consumer Protection,High,100,45,Male,,Yes,Rural,24426,Medium,4824,Yes
+830,Sunrise Enterprises vs State of Delhi,Theft,,71,46,Male,Healthy,No,Rural,49775,High,4976,Yes
+831,Sita Devi vs Ram Kumar,Traffic Violation,High,348,46,Female,Sick,Yes,Urban,41581,Medium,2673,
+832,XYZ Pvt Ltd vs John Doe,Motor Vehicle Accident,Low,233,33,Male,Healthy,No,Rural,20258,Low,1968,Yes
+833,XYZ Pvt Ltd vs John Doe,Theft,Low,11,43,Other,Sick,Yes,Rural,4086,,2932,Yes
+834,Global Tech Solutions vs Ramesh Singh,Property Dispute,Low,84,52,Male,Sick,No,Rural,26956,High,1266,Yes
+835,Sunrise Enterprises vs State of Delhi,Traffic Violation,High,224,64,Female,,No,Urban,35438,High,3764,No
+836,Sita Devi vs Ram Kumar,Traffic Violation,High,305,48,Male,Critical,Yes,Urban,4101,Medium,2737,No
+837,National Insurance Co. vs Rajesh Kumar,Bank Check Bounce,Low,156,60,Male,Critical,No,Urban,34910,Low,3129,No
+838,Amit Patel vs Neha Gupta,Bank Check Bounce,Medium,129,49,Male,Critical,Yes,Urban,33283,High,372,No
+839,XYZ Pvt Ltd vs John Doe,Property Dispute,Low,358,33,Male,Sick,Yes,Urban,29486,Low,4377,No
+840,Kiran Enterprises vs Rakesh Kumar,Matrimonial Dispute,High,254,52,Female,,No,Urban,27437,Low,340,No
+841,Rahul Sharma vs State of Maharashtra,Rent Dispute,Low,347,32,Female,Sick,No,Urban,15079,Low,4335,
+842,Kiran Enterprises vs Rakesh Kumar,Traffic Violation,,104,51,Female,Critical,Yes,Urban,21080,Low,492,
+843,Amit Patel vs Neha Gupta,Contract Dispute,High,61,20,Male,Critical,No,Urban,36409,Medium,1511,Yes
+844,National Insurance Co. vs Rajesh Kumar,Rent Dispute,Medium,190,36,Other,Sick,No,Urban,31703,High,1137,Yes
+845,Amit Patel vs Neha Gupta,Matrimonial Dispute,,148,60,Male,Critical,No,Rural,10525,Low,4144,
+846,Amit Patel vs Neha Gupta,Environmental Violation,,7,28,Female,Sick,Yes,Urban,43846,High,2779,Yes
+847,Mohan Lal vs Pooja Mehta,Matrimonial Dispute,Medium,80,68,Other,Critical,No,Rural,12352,Medium,2625,No
+848,Prakash Associates vs Rani Sharma,Property Dispute,High,219,55,Other,Critical,Yes,Urban,18490,Low,907,
+849,Sunrise Enterprises vs State of Delhi,Matrimonial Dispute,Low,127,34,Other,Sick,Yes,Rural,5959,Medium,428,No
+850,Sita Devi vs Ram Kumar,Consumer Protection,Low,351,35,Other,Critical,No,Rural,48905,Low,1710,
+851,Sita Devi vs Ram Kumar,Motor Vehicle Accident,,208,30,Other,,No,Urban,7771,High,1915,Yes
+852,XYZ Pvt Ltd vs John Doe,Bank Check Bounce,High,245,39,Female,Healthy,No,Rural,44135,Low,3472,No
+853,The People vs Mohan Joshi,Bank Check Bounce,Medium,290,42,Male,Sick,No,Urban,43561,Medium,761,Yes
+854,National Insurance Co. vs Rajesh Kumar,Contract Dispute,High,251,69,Female,Critical,No,Rural,25213,High,885,
+855,Sunrise Enterprises vs State of Delhi,Consumer Protection,Medium,8,58,Male,Critical,No,Rural,31124,Medium,4404,
+856,Sita Devi vs Ram Kumar,Consumer Protection,,218,37,Male,Sick,No,Urban,22400,Low,2177,No
+857,The People vs Mohan Joshi,Theft,Low,28,30,Male,,No,Rural,31785,,4054,Yes
+858,Kiran Enterprises vs Rakesh Kumar,Rent Dispute,Medium,318,61,Other,Healthy,No,Rural,30860,Medium,1908,
+859,Kiran Enterprises vs Rakesh Kumar,Matrimonial Dispute,,38,48,Male,Sick,Yes,Urban,21742,,2877,No
+860,Kiran Enterprises vs Rakesh Kumar,Consumer Protection,Medium,125,53,Other,Critical,No,Urban,49706,Low,1577,Yes
+861,Rahul Sharma vs State of Maharashtra,Environmental Violation,High,357,39,Male,Sick,No,Rural,41062,High,2454,No
+862,Sunrise Enterprises vs State of Delhi,Rent Dispute,,349,21,Female,Healthy,No,Urban,45532,,4370,No
+863,Prakash Associates vs Rani Sharma,Traffic Violation,High,218,36,Other,,Yes,Urban,31649,Medium,4302,
+864,XYZ Pvt Ltd vs John Doe,Rent Dispute,High,92,52,Female,Critical,No,Rural,12686,Medium,472,Yes
+865,Global Tech Solutions vs Ramesh Singh,Property Dispute,,64,70,Other,Critical,Yes,Urban,46945,Medium,528,Yes
+866,XYZ Pvt Ltd vs John Doe,Matrimonial Dispute,High,215,51,Male,Healthy,No,Rural,14980,Low,543,Yes
+867,National Insurance Co. vs Rajesh Kumar,Consumer Protection,,79,57,Other,Critical,Yes,Urban,49753,Low,2506,No
+868,Rahul Sharma vs State of Maharashtra,Rent Dispute,High,189,23,Male,Sick,Yes,Rural,40703,Low,4659,Yes
+869,Mohan Lal vs Pooja Mehta,Environmental Violation,,281,31,Female,Sick,No,Rural,24248,High,2126,No
+870,Mohan Lal vs Pooja Mehta,Environmental Violation,High,290,31,Female,Critical,Yes,Rural,25492,,4631,Yes
+871,Sita Devi vs Ram Kumar,Consumer Protection,High,39,48,Male,Healthy,No,Rural,47235,Medium,3625,
+872,Amit Patel vs Neha Gupta,Traffic Violation,Low,65,62,Other,Healthy,No,Urban,44794,High,2151,
+873,Kiran Enterprises vs Rakesh Kumar,Theft,High,259,46,Other,Healthy,Yes,Urban,49186,Low,2787,
+874,Kiran Enterprises vs Rakesh Kumar,Bank Check Bounce,High,193,62,Female,Sick,Yes,Urban,6328,Medium,1951,No
+875,Global Tech Solutions vs Ramesh Singh,Rent Dispute,Medium,14,70,Male,Healthy,No,Urban,10742,Medium,2572,Yes
+876,Kiran Enterprises vs Rakesh Kumar,Contract Dispute,Low,283,18,Other,Sick,No,Urban,7822,High,3797,Yes
+877,Rahul Sharma vs State of Maharashtra,Environmental Violation,,243,57,Female,,No,Rural,7584,High,3243,
+878,Amit Patel vs Neha Gupta,Bank Check Bounce,High,267,64,Male,Healthy,No,Rural,1708,Low,3395,No
+879,Amit Patel vs Neha Gupta,Matrimonial Dispute,High,280,32,Other,,Yes,Urban,42731,,3305,No
+880,ABC vs Union of India,Rent Dispute,Low,74,32,Female,Healthy,No,Urban,43240,,1674,
+881,Kiran Enterprises vs Rakesh Kumar,Environmental Violation,,147,62,Other,Sick,No,Urban,47289,Medium,2126,No
+882,Sunrise Enterprises vs State of Delhi,Motor Vehicle Accident,Low,5,42,Other,,Yes,Rural,49300,,2114,
+883,Sita Devi vs Ram Kumar,Matrimonial Dispute,High,90,21,Male,Healthy,No,Urban,15475,High,4155,Yes
+884,The People vs Mohan Joshi,Bank Check Bounce,Low,127,39,Other,,No,Urban,44026,High,3671,
+885,Prakash Associates vs Rani Sharma,Environmental Violation,,100,65,Other,Sick,No,Urban,41623,Low,48,Yes
+886,National Insurance Co. vs Rajesh Kumar,Theft,Medium,29,59,Other,Critical,Yes,Urban,24438,Medium,4413,Yes
+887,Global Tech Solutions vs Ramesh Singh,Rent Dispute,,294,38,Male,,No,Urban,24515,,155,No
+888,Mohan Lal vs Pooja Mehta,Motor Vehicle Accident,High,211,26,Female,,Yes,Rural,37440,,3787,Yes
+889,Sunrise Enterprises vs State of Delhi,Consumer Protection,,51,49,Other,Healthy,Yes,Urban,44719,Low,3504,
+890,Prakash Associates vs Rani Sharma,Bank Check Bounce,High,310,21,Male,Sick,Yes,Rural,12579,,255,Yes
+891,The People vs Mohan Joshi,Environmental Violation,Medium,132,19,Male,,No,Rural,13959,,383,
+892,Prakash Associates vs Rani Sharma,Rent Dispute,,170,51,Other,Healthy,No,Urban,43722,Medium,3624,
+893,The People vs Mohan Joshi,Motor Vehicle Accident,,102,23,Female,Sick,No,Rural,7912,,3873,No
+894,Rahul Sharma vs State of Maharashtra,Environmental Violation,Low,147,70,Female,,Yes,Rural,15150,Medium,892,Yes
+895,National Insurance Co. vs Rajesh Kumar,Theft,Medium,254,42,Other,Healthy,No,Urban,31726,High,3433,
+896,National Insurance Co. vs Rajesh Kumar,Property Dispute,Low,321,38,Male,,No,Urban,5031,,2544,
+897,Amit Patel vs Neha Gupta,Property Dispute,,274,31,Female,,No,Rural,43112,Medium,3744,No
+898,Amit Patel vs Neha Gupta,Theft,Low,72,30,Other,,Yes,Urban,2046,Medium,699,Yes
+899,Kiran Enterprises vs Rakesh Kumar,Rent Dispute,,161,38,Other,,Yes,Rural,34580,Medium,82,No
+900,Global Tech Solutions vs Ramesh Singh,Bank Check Bounce,Low,84,54,Other,Critical,Yes,Urban,25888,High,3761,Yes
+901,Kiran Enterprises vs Rakesh Kumar,Rent Dispute,Medium,26,55,Male,Critical,Yes,Urban,49636,Medium,141,
+902,Prakash Associates vs Rani Sharma,Rent Dispute,Low,243,69,Other,Healthy,No,Rural,3034,Low,3776,
+903,Sita Devi vs Ram Kumar,Theft,Low,330,43,Female,,No,Urban,44924,Medium,4434,No
+904,Mohan Lal vs Pooja Mehta,Matrimonial Dispute,High,198,37,Female,,No,Rural,35764,Medium,2929,
+905,ABC vs Union of India,Contract Dispute,,268,59,Other,Sick,Yes,Urban,28843,Low,4198,
+906,Global Tech Solutions vs Ramesh Singh,Consumer Protection,Medium,50,55,Male,Healthy,Yes,Urban,14324,High,1472,No
+907,Prakash Associates vs Rani Sharma,Consumer Protection,Low,222,33,Male,Healthy,No,Rural,36624,,600,No
+908,Amit Patel vs Neha Gupta,Consumer Protection,Medium,213,52,Other,Sick,Yes,Rural,24501,High,3309,Yes
+909,Prakash Associates vs Rani Sharma,Bank Check Bounce,High,305,40,Other,Critical,Yes,Rural,13754,Medium,1228,Yes
+910,Sita Devi vs Ram Kumar,Contract Dispute,Low,243,18,Other,Critical,Yes,Urban,28760,,2689,Yes
+911,Global Tech Solutions vs Ramesh Singh,Matrimonial Dispute,High,78,44,Male,Healthy,No,Urban,28571,High,3145,
+912,Sunrise Enterprises vs State of Delhi,Bank Check Bounce,Medium,128,18,Female,Critical,No,Rural,21930,Low,4735,
+913,Global Tech Solutions vs Ramesh Singh,Traffic Violation,Medium,328,68,Female,,Yes,Urban,18006,Low,455,Yes
+914,National Insurance Co. vs Rajesh Kumar,Environmental Violation,,85,55,Other,Healthy,No,Rural,49129,,1850,
+915,Mohan Lal vs Pooja Mehta,Motor Vehicle Accident,,358,35,Male,Healthy,Yes,Rural,17998,Medium,471,Yes
+916,Kiran Enterprises vs Rakesh Kumar,Matrimonial Dispute,Medium,347,34,Other,,No,Urban,30745,Low,2752,
+917,ABC vs Union of India,Traffic Violation,Medium,27,25,Male,Sick,No,Rural,30298,High,1436,No
+918,Sunrise Enterprises vs State of Delhi,Matrimonial Dispute,High,235,61,Other,Critical,No,Rural,15363,Medium,3869,Yes
+919,ABC vs Union of India,Theft,Medium,342,61,Male,Sick,No,Rural,32475,,4976,Yes
+920,Sunrise Enterprises vs State of Delhi,Theft,,244,47,Male,,Yes,Urban,12820,,2638,Yes
+921,Kiran Enterprises vs Rakesh Kumar,Motor Vehicle Accident,,170,67,Female,Sick,Yes,Rural,3804,Medium,3202,
+922,Sita Devi vs Ram Kumar,Environmental Violation,,360,25,Female,Sick,No,Urban,32067,Low,4736,
+923,Rahul Sharma vs State of Maharashtra,Matrimonial Dispute,Medium,13,54,Other,Sick,No,Rural,17791,Low,4915,Yes
+924,The People vs Mohan Joshi,Motor Vehicle Accident,Medium,120,27,Male,Critical,Yes,Urban,32749,Low,4672,
+925,Prakash Associates vs Rani Sharma,Property Dispute,,32,24,Female,Sick,No,Rural,6759,Low,731,
+926,The People vs Mohan Joshi,Matrimonial Dispute,High,95,58,Male,Sick,Yes,Urban,32913,High,1603,No
+927,ABC vs Union of India,Bank Check Bounce,High,348,27,Female,Critical,No,Urban,43429,Medium,1077,Yes
+928,ABC vs Union of India,Motor Vehicle Accident,Low,215,59,Male,Critical,No,Urban,17848,Low,4494,
+929,Sita Devi vs Ram Kumar,Consumer Protection,Low,323,40,Male,Sick,No,Rural,36690,Low,2684,
+930,Sita Devi vs Ram Kumar,Matrimonial Dispute,High,33,45,Female,Critical,No,Rural,10176,Low,1565,No
+931,National Insurance Co. vs Rajesh Kumar,Environmental Violation,High,109,45,Male,,Yes,Urban,28529,,3501,No
+932,Prakash Associates vs Rani Sharma,Rent Dispute,,318,50,Other,Critical,Yes,Rural,11026,,373,No
+933,Amit Patel vs Neha Gupta,Bank Check Bounce,Medium,208,51,Female,Sick,No,Urban,37919,,1210,Yes
+934,Prakash Associates vs Rani Sharma,Traffic Violation,Medium,260,59,Other,,No,Rural,39612,High,1134,
+935,Rahul Sharma vs State of Maharashtra,Motor Vehicle Accident,Medium,333,27,Other,Healthy,No,Urban,10850,Medium,1516,No
+936,Amit Patel vs Neha Gupta,Motor Vehicle Accident,,4,68,Other,Critical,Yes,Urban,48620,High,4665,Yes
+937,Prakash Associates vs Rani Sharma,Matrimonial Dispute,Low,255,51,Other,Sick,No,Urban,21782,Medium,2331,Yes
+938,National Insurance Co. vs Rajesh Kumar,Theft,High,223,30,Other,Sick,Yes,Urban,17906,,1002,Yes
+939,ABC vs Union of India,Theft,Low,5,19,Female,Critical,No,Urban,17328,,1898,
+940,Mohan Lal vs Pooja Mehta,Theft,Low,352,62,Other,Sick,No,Urban,11155,High,4842,No
+941,Prakash Associates vs Rani Sharma,Traffic Violation,Low,144,22,Male,Sick,No,Rural,31201,,2223,Yes
+942,XYZ Pvt Ltd vs John Doe,Contract Dispute,High,73,26,Female,Healthy,Yes,Rural,6396,Medium,4828,
+943,Sunrise Enterprises vs State of Delhi,Bank Check Bounce,High,223,37,Female,Healthy,Yes,Rural,3383,,4202,Yes
+944,The People vs Mohan Joshi,Motor Vehicle Accident,Medium,269,40,Female,,Yes,Urban,19050,,2978,No
+945,XYZ Pvt Ltd vs John Doe,Bank Check Bounce,Medium,137,25,Male,Critical,Yes,Urban,30779,Medium,1647,Yes
+946,Sita Devi vs Ram Kumar,Bank Check Bounce,High,91,22,Male,,Yes,Rural,37908,High,1261,No
+947,The People vs Mohan Joshi,Contract Dispute,Medium,263,38,Other,Sick,Yes,Urban,4926,Low,4929,No
+948,Global Tech Solutions vs Ramesh Singh,Rent Dispute,Low,61,33,Other,,Yes,Rural,3082,High,755,
+949,Sita Devi vs Ram Kumar,Motor Vehicle Accident,High,256,45,Male,Sick,No,Rural,7922,Low,4961,Yes
+950,The People vs Mohan Joshi,Bank Check Bounce,High,158,52,Other,Critical,No,Rural,7296,Low,215,No
+951,Rahul Sharma vs State of Maharashtra,Theft,Low,80,55,Male,Critical,No,Rural,43591,Medium,1891,Yes
+952,Sunrise Enterprises vs State of Delhi,Rent Dispute,,77,39,Female,,Yes,Urban,12797,Medium,3603,
+953,Sita Devi vs Ram Kumar,Contract Dispute,High,168,56,Female,Critical,No,Rural,35349,Low,2241,Yes
+954,National Insurance Co. vs Rajesh Kumar,Contract Dispute,Medium,278,43,Female,Sick,Yes,Rural,15548,High,1073,Yes
+955,Kiran Enterprises vs Rakesh Kumar,Traffic Violation,High,49,61,Male,Sick,Yes,Rural,9169,,2241,Yes
+956,National Insurance Co. vs Rajesh Kumar,Contract Dispute,High,86,56,Other,Critical,No,Urban,34883,Medium,2435,
+957,Amit Patel vs Neha Gupta,Environmental Violation,Low,314,19,Female,,No,Urban,31315,Low,763,Yes
+958,Sunrise Enterprises vs State of Delhi,Bank Check Bounce,Medium,17,43,Female,,No,Urban,32340,,3601,No
+959,Rahul Sharma vs State of Maharashtra,Traffic Violation,Low,56,43,Other,,No,Urban,42662,Medium,3377,Yes
+960,Amit Patel vs Neha Gupta,Matrimonial Dispute,High,316,58,Female,,No,Urban,19937,Low,2243,
+961,Amit Patel vs Neha Gupta,Environmental Violation,Medium,7,28,Male,Critical,No,Rural,17788,Low,4524,Yes
+962,Mohan Lal vs Pooja Mehta,Theft,Low,127,24,Female,Sick,No,Urban,13033,Low,1150,
+963,Kiran Enterprises vs Rakesh Kumar,Matrimonial Dispute,Low,46,46,Other,,No,Rural,30176,High,762,Yes
+964,The People vs Mohan Joshi,Rent Dispute,High,166,20,Other,Critical,Yes,Urban,18332,Low,3516,Yes
+965,The People vs Mohan Joshi,Traffic Violation,High,73,42,Male,,Yes,Urban,35596,High,673,
+966,National Insurance Co. vs Rajesh Kumar,Contract Dispute,,62,18,Male,,Yes,Urban,47493,Medium,4797,No
+967,Global Tech Solutions vs Ramesh Singh,Contract Dispute,Medium,44,42,Female,,No,Rural,36080,Low,2842,
+968,Rahul Sharma vs State of Maharashtra,Rent Dispute,Low,10,23,Other,Critical,No,Rural,41574,High,3786,
+969,Prakash Associates vs Rani Sharma,Consumer Protection,High,37,31,Male,,No,Urban,32891,Low,218,Yes
+970,XYZ Pvt Ltd vs John Doe,Contract Dispute,High,172,34,Other,Sick,No,Urban,14991,Low,2034,
+971,National Insurance Co. vs Rajesh Kumar,Motor Vehicle Accident,High,225,37,Male,,Yes,Urban,7608,,298,No
+972,Amit Patel vs Neha Gupta,Contract Dispute,High,243,45,Female,Critical,No,Rural,40270,Medium,1512,No
+973,Mohan Lal vs Pooja Mehta,Traffic Violation,Medium,33,49,Female,Healthy,No,Urban,20692,High,2583,No
+974,Amit Patel vs Neha Gupta,Property Dispute,,76,20,Male,Sick,Yes,Urban,21673,Low,1921,No
+975,Global Tech Solutions vs Ramesh Singh,Consumer Protection,,65,53,Male,,No,Rural,32151,Low,3163,Yes
+976,XYZ Pvt Ltd vs John Doe,Rent Dispute,Medium,9,23,Male,Healthy,Yes,Rural,43087,High,2463,Yes
+977,Prakash Associates vs Rani Sharma,Environmental Violation,,202,42,Male,Sick,Yes,Urban,48413,Medium,4865,No
+978,National Insurance Co. vs Rajesh Kumar,Consumer Protection,,312,62,Other,Critical,No,Urban,35391,Medium,3851,Yes
+979,Sita Devi vs Ram Kumar,Bank Check Bounce,Low,361,57,Other,,Yes,Rural,2903,,2452,Yes
+980,Mohan Lal vs Pooja Mehta,Environmental Violation,,327,26,Other,Healthy,No,Urban,5686,Low,333,No
+981,The People vs Mohan Joshi,Matrimonial Dispute,High,38,58,Female,Critical,No,Rural,36350,High,3010,No
+982,Kiran Enterprises vs Rakesh Kumar,Traffic Violation,Medium,78,59,Other,Critical,No,Urban,28645,,146,No
+983,Sita Devi vs Ram Kumar,Bank Check Bounce,Low,131,54,Female,Healthy,Yes,Urban,41242,Medium,1532,
+984,Rahul Sharma vs State of Maharashtra,Consumer Protection,Low,118,57,Female,Healthy,Yes,Rural,35701,,788,Yes
+985,Amit Patel vs Neha Gupta,Property Dispute,,108,60,Other,,No,Urban,17579,High,2313,
+986,Amit Patel vs Neha Gupta,Motor Vehicle Accident,High,193,42,Other,Critical,Yes,Rural,11028,Medium,3033,No
+987,Kiran Enterprises vs Rakesh Kumar,Matrimonial Dispute,Medium,81,27,Male,,Yes,Urban,39413,Low,742,Yes
+988,Kiran Enterprises vs Rakesh Kumar,Environmental Violation,,346,40,Male,Critical,Yes,Urban,48757,Medium,148,No
+989,Amit Patel vs Neha Gupta,Environmental Violation,,112,62,Other,Critical,Yes,Rural,30339,Medium,2415,No
+990,Rahul Sharma vs State of Maharashtra,Consumer Protection,Low,108,61,Other,Critical,No,Rural,13342,High,2534,Yes
+991,Sita Devi vs Ram Kumar,Consumer Protection,High,279,52,Other,Critical,Yes,Rural,21119,,3451,Yes
+992,Kiran Enterprises vs Rakesh Kumar,Motor Vehicle Accident,High,361,61,Male,,Yes,Rural,2421,Medium,4278,No
+993,Amit Patel vs Neha Gupta,Consumer Protection,Medium,257,46,Other,Sick,No,Rural,31897,Low,2106,
+994,Mohan Lal vs Pooja Mehta,Environmental Violation,,177,70,Male,Sick,Yes,Urban,4160,Medium,3697,Yes
+995,ABC vs Union of India,Contract Dispute,,45,19,Female,,No,Urban,8066,Low,4658,No
+996,Mohan Lal vs Pooja Mehta,Property Dispute,Low,357,54,Male,Healthy,No,Urban,46718,Low,3307,No
+997,Mohan Lal vs Pooja Mehta,Theft,Medium,212,27,Female,,Yes,Urban,36086,High,2457,Yes
+998,Prakash Associates vs Rani Sharma,Rent Dispute,Medium,176,70,Male,Sick,No,Rural,36484,Medium,3161,
+999,The People vs Mohan Joshi,Consumer Protection,High,18,35,Female,Critical,No,Rural,13631,Medium,4198,
